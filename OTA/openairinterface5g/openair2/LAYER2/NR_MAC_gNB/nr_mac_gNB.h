@@ -424,6 +424,10 @@ typedef struct NR_sched_pucch {
   int csi_bits;
   bool simultaneous_harqcsi;
   uint8_t dai_c;
+  /////////////////////////////////
+  //[SR] downlink tput
+  bool harq_f2;
+  /////////////////////////////////
   uint8_t timing_indicator;
   uint8_t resource_indicator;
   int r_pucch;

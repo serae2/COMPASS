@@ -179,6 +179,22 @@ static void handle_nr_ulsch(NR_UL_IND_t *UL_info)
                 crc->timing_advance,
                 crc->ul_cqi,
                 crc->rssi);
+
+      /////////////////////////////////////////////////////////////////
+      //[COMPASS]
+      static int ultrace = -1;
+      if (ultrace < 0) ultrace = getenv("ULTRACE") ? 1 : 0;
+      if (ultrace)
+        LOG_E(NR_MAC,
+              "[ULTRACE][OAI_CONSUME] invoke=%4d.%2d rx_result=%4d.%2d "
+              "rnti=%04x crc=%s\n",
+              UL_info->frame,
+              UL_info->slot,
+              UL_info->rx_ind.sfn,
+              UL_info->rx_ind.slot,
+              crc->rnti,
+              crc->tb_crc_status ? "fail" : "ok");
+      /////////////////////////////////////////////////////////////////
     }
     UL_info->rx_ind.number_of_pdus = 0;
     UL_info->crc_ind.number_crcs = 0;

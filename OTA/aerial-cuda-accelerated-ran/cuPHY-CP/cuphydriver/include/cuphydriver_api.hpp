@@ -510,6 +510,14 @@ struct context_config
     uint16_t max_harq_tx_count_non_bundled;                     ///< Maximum HARQ transmissions for non-bundled PDUs
     uint8_t ul_input_buffer_per_cell;                           ///< Number of UL input buffers per cell (circular buffer depth)
     uint8_t ul_input_buffer_per_cell_srs;                       ///< Number of UL input buffers per cell for SRS (circular buffer depth)
+    
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    uint32_t compass_dl_delay_ns;   /// DL compute release delay from tick
+    uint32_t compass_ul_delay_ns;   /// UL compute release delay from T0
+    uint8_t  compass_trace;         /// enable ULTRACE/DLTRACE logs
+    /////////////////////////////////////////////////////////////////
+
     uint32_t max_ru_unhealthy_ul_slots;                         ///< Maximum consecutive unhealthy UL slots before RU declared failed
     uint8_t ul_pcap_capture_enable;                             ///< Enable UL PCAP packet capture (0=disabled, 1=enabled)
     uint8_t ul_pcap_capture_thread_cpu_affinity;                ///< CPU core affinity for UL PCAP capture thread

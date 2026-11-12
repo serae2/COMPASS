@@ -348,6 +348,14 @@ PhyDriverCtx::PhyDriverCtx(const context_config& ctx_cfg) :
     max_harq_tx_count_bundled = ctx_cfg.max_harq_tx_count_bundled;
     max_harq_tx_count_non_bundled = ctx_cfg.max_harq_tx_count_non_bundled;
     ul_input_buffer_per_cell = ctx_cfg.ul_input_buffer_per_cell;
+
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    compass_dl_delay_ns = ctx_cfg.compass_dl_delay_ns;
+    compass_ul_delay_ns = ctx_cfg.compass_ul_delay_ns;
+    compass_trace       = ctx_cfg.compass_trace;
+    /////////////////////////////////////////////////////////////////
+
     ul_input_buffer_per_cell_srs = ctx_cfg.ul_input_buffer_per_cell_srs;
     ul_order_max_rx_pkts    = (ctx_cfg.ul_order_max_rx_pkts == 0 ? (ORDER_KERNEL_MAX_RX_PKTS) : ctx_cfg.ul_order_max_rx_pkts);
     ul_order_rx_pkts_timeout_ns    = (ctx_cfg.ul_order_rx_pkts_timeout_ns == 0 ? (ORDER_KERNEL_RX_PKTS_TIMEOUT_NS) : ctx_cfg.ul_order_rx_pkts_timeout_ns);
@@ -3962,6 +3970,14 @@ uint8_t PhyDriverCtx:: getUlInputBufferPerCell() const {
 uint8_t PhyDriverCtx:: getUlInputBufferPerCellSrs() const {
     return ul_input_buffer_per_cell_srs;
 }
+
+/////////////////////////////////////////////////////////////////
+//[COMPASS]
+uint32_t PhyDriverCtx::getCompassDlDelayNs() const { return compass_dl_delay_ns; }
+uint32_t PhyDriverCtx::getCompassUlDelayNs() const { return compass_ul_delay_ns; }
+bool     PhyDriverCtx::getCompassTrace()     const { return compass_trace != 0; }
+/////////////////////////////////////////////////////////////////
+
 
 bool PhyDriverCtx::getAggrObjFreeStatus() {
 

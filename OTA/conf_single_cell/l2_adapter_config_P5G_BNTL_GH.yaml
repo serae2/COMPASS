@@ -18,13 +18,13 @@ aerial_sdk_version: 26-2-cubb
 #gnb_module
 msg_type: scf_5g_fapi
 phy_class: scf_5g_fapi
-slot_advance: 3 #4 #2 #4 #SR 6 # change v3: 3 -> 6 # change v4: 6 -> 3 change v6 4 (4,4 is current best)
+slot_advance: 4 #4 #2 #4 #SR 6 # change v3: 3 -> 6 # change v4: 6 -> 3 change v6 4 (4,4 is current best)
 
 # tick_generator_mode: 0 - poll + sleep; 1 - sleep; 2 - timer_fd
 tick_generator_mode: 1
 
 # Allowed maximum latency of SLOT FAPI messages which send from L2 to L1. Unit: slot
-allowed_fapi_latency: 0 # change v6 0 # change v4: 1, allow more latency for better performance
+allowed_fapi_latency: 1 # change v6 0 # change v4: 1, allow more latency for better performance
 
 # Allowed tick interval error. Unit: us
 allowed_tick_error: 10

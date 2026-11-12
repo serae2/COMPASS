@@ -16,6 +16,9 @@
 #include "common/utils/T/T.h"
 #include "common/utils/nr/nr_common.h"
 #include "nfapi/oai_integration/vendor_ext.h"
+
+#include <stdlib.h>
+
 static void nr_fill_nfapi_pucch(nr_cell_sched_t *cell, frame_t frame, slot_t slot, const NR_sched_pucch_t *pucch, NR_UE_info_t* UE)
 {
 
@@ -1044,6 +1047,7 @@ void handle_nr_uci_pucch_2_3_4(module_id_t mod_id, int cell_id, frame_t frame, s
   }
 
   if ((uci_234->pduBitmap >> 1) & 0x01) {
+
     // iterate over received harq bits
     for (int harq_bit = 0; harq_bit < uci_234->harq.harq_bit_len; harq_bit++) {
       int rev_bit = uci_234->harq.harq_bit_len - 1 - harq_bit;
@@ -1213,6 +1217,13 @@ int nr_acknack_scheduling(nr_cell_sched_t *cell,
    dci_format = UE->current_DL_BWP.dci_format;
   uint8_t pdsch_to_harq_feedback[8];
   int fb_size = get_pdsch_to_harq_feedback(pucch_Config, dci_format, pdsch_to_harq_feedback);
+
+  /////////////////////////////////
+  //[SR] allow >2 HARQ-ACK bits per PUCCH by reserving F2 resource
+  static int format2_enable = -1;
+  if (format2_enable < 0) format2_enable = getenv("FORMAT2_enable") ? 1 : 0;
+  /////////////////////////////////
+  
   for (int f = 0; f < fb_size; f++) {
     // can't schedule ACKNACK before minimum feedback time
     if((pdsch_to_harq_feedback[f] + NTN_gNB_Koffset) < minfbtime)
@@ -1241,9 +1252,21 @@ int nr_acknack_scheduling(nr_cell_sched_t *cell,
             frame_slot.s,
             curr_pucch->dai_c,
             curr_pucch->csi_bits);
-      // we can't schedule if short pucch is already full
-      if (curr_pucch->csi_bits == 0 && curr_pucch->dai_c == 2)
+      /////////////////////////////////
+      //[SR] allow >2 HARQ-ACK bits per PUCCH by reserving F2 resource
+      
+      // // we can't schedule if short pucch is already full
+      
+      if (format2_enable < 0){
+        if (curr_pucch->csi_bits == 0 && curr_pucch->dai_c == 2)
         continue;
+      }else{
+        // F0 max 2 bits; if F2 PRBs were reserved at activation, allow up to 4 (one DDDSU period)
+        if (curr_pucch->csi_bits == 0 && curr_pucch->dai_c >= (curr_pucch->harq_f2 ? 4 : 2))
+          continue;
+      }
+      /////////////////////////////////
+
       // if there is CSI but simultaneous HARQ+CSI is disable we can't schedule
       if (curr_pucch->csi_bits > 0 && !curr_pucch->simultaneous_harqcsi)
         continue;
@@ -1331,6 +1354,34 @@ int nr_acknack_scheduling(nr_cell_sched_t *cell,
             curr_pucch->dai_c);
       // blocking resources for current PUCCH in VRB map
       set_pucch0_vrb_occupation(curr_pucch, vrb_map_UL, bwp_start);
+
+      /////////////////////////////////
+      //[SR] allow >2 HARQ-ACK bits per PUCCH by reserving F2 resource
+      
+      if (format2_enable){
+        // also reserve the F2 resource so that >2 HARQ-ACK bits can be carried in this slot
+        curr_pucch->harq_f2 = false;
+        if (pucch_Config && r_pucch < 0 && pucch_Config->resourceToAddModList->list.count > 1) {
+          NR_PUCCH_Resource_t *f2 = pucch_Config->resourceToAddModList->list.array[1]; // OAI adds F2 (id 2) as 2nd resource
+          if (f2->format.present == NR_PUCCH_Resource__format_PR_format2) {
+            const int start = f2->startingPRB;
+            const int len = f2->format.choice.format2->nrofPRBs;
+            const uint64_t mask = SL_to_bitmap(f2->format.choice.format2->startingSymbolIndex,
+                                              f2->format.choice.format2->nrofSymbols);
+            bool is_free = true;
+            for (int i = start; i < start + len; i++)
+              is_free &= !(vrb_map_UL[i + bwp_start] & mask);
+            if (is_free) {
+              for (int i = start; i < start + len; i++)
+                vrb_map_UL[i + bwp_start] |= mask;
+              curr_pucch->harq_f2 = true;
+            }
+          }
+        }
+      }
+
+      /////////////////////////////////
+
       return pucch_index; // index of current PUCCH structure
     }
   }

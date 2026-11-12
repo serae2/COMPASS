@@ -177,6 +177,14 @@
 #define YAML_PARAM_MAX_HARQ_TX_COUNT_NON_BUNDLED "max_harq_tx_count_non_bundled"
 #define YAML_PARAM_UL_INPUT_BUFFER_NUM_PER_CELL "ul_input_buffer_per_cell"
 #define YAML_PARAM_UL_INPUT_BUFFER_NUM_PER_CELL_SRS "ul_input_buffer_per_cell_srs"
+
+/////////////////////////////////////////////////////////////////
+//[COMPASS]
+#define YAML_PARAM_COMPASS_DL_DELAY_NS "compass_dl_delay_ns"
+#define YAML_PARAM_COMPASS_UL_DELAY_NS "compass_ul_delay_ns"
+#define YAML_PARAM_COMPASS_TRACE       "compass_trace"
+/////////////////////////////////////////////////////////////////
+
 #define YAML_PARAM_MAX_RU_UNHEALTHY_UL_SLOTS "max_ru_unhealthy_ul_slots"
 #define YAML_PARAM_SRS_CHEST_ALGO_TYPE "srs_chest_algo_type"
 #define YAML_PARAM_SRS_CHEST_TOL2_NORMALIZATION_ALGO_TYPE "srs_chest_tol2_normalization_algo_type"
@@ -445,6 +453,12 @@ struct cuphydriver_config
     uint16_t max_harq_tx_count_non_bundled;
     uint8_t ul_input_buffer_per_cell;
     uint8_t ul_input_buffer_per_cell_srs;
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    uint32_t compass_dl_delay_ns;
+    uint32_t compass_ul_delay_ns;
+    uint8_t  compass_trace;
+    /////////////////////////////////////////////////////////////////
     uint32_t max_ru_unhealthy_ul_slots;
     uint8_t ul_pcap_capture_enable;
     uint8_t ul_pcap_capture_thread_cpu_affinity;
@@ -634,6 +648,12 @@ public:
     uint16_t& get_max_harq_tx_count_non_bundled();
     uint8_t& get_ul_input_buffer_per_cell();
     uint8_t& get_ul_input_buffer_per_cell_srs();
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    uint32_t& get_compass_dl_delay_ns();
+    uint32_t& get_compass_ul_delay_ns();
+    uint8_t&  get_compass_trace();
+    /////////////////////////////////////////////////////////////////
     uint32_t& get_max_ru_unhealthy_ul_slots();
     uint8_t& get_ul_pcap_capture_enable();
     uint8_t& get_ul_pcap_capture_thread_cpu_affinity();

@@ -16,6 +16,8 @@
 #include "openair3/NRPPA/nrppa_gNB_config.h"
 #include "openair2/F1AP/lib/f1ap_positioning.h"
 
+#include <stdlib.h>
+
 static const uint16_t NR_TRANSFORM_PRECODE_RB_LUT[274] = {
     0,   1,   2,   3,   4,   5,   6,   6,   8,   9,   10,  10,  12,  12,  12,  15,  16,  16,  18,  18,  20,  20,  20,  20,  24,
     25,  25,  27,  27,  27,  30,  30,  32,  32,  32,  32,  36,  36,  36,  36,  40,  40,  40,  40,  40,  45,  45,  45,  48,  48,
@@ -2859,6 +2861,15 @@ void nr_ulsch_preprocessor(gNB_MAC_INST *nr_mac, nr_cell_sched_t *cell, post_pro
           next->s,
           sched,
           last_dl);
+    
+      /////////////////////////////////////////////////////////////////
+      //[COMPASS]
+      static int ultrace = -1;
+      if (ultrace < 0) ultrace = getenv("ULTRACE") ? 1 : 0;
+      if (ultrace)
+        LOG_E(NR_MAC, "[ULTRACE][grant] run pf_ul() at %4d.%2d with k2 %d (ULSCH at %4d.%2d) scheduled %d last_dl %d\n", frame, slot, k2, next->f, next->s, sched, last_dl);
+      /////////////////////////////////////////////////////////////////
+    
     /* if we did not schedule anything, and it's not the last slot, break. In
      * the case we did schedule or it's the last slot (see above!), continue
      * advancing till there is no TDA anymore */

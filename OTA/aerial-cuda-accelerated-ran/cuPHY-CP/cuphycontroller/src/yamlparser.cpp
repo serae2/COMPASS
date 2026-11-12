@@ -1446,6 +1446,27 @@ int YamlParser::parse_cuphydriver_configs(yaml::node root)
             phydriver_config.ul_input_buffer_per_cell = 10;
         }
 
+        /////////////////////////////////////////////////////////////////
+        //[COMPASS]
+        try { phydriver_config.compass_dl_delay_ns = static_cast<uint32_t>(root[YAML_PARAM_COMPASS_DL_DELAY_NS]); }
+        catch (const std::exception& e) { 
+            NVLOGW_FMT(TAG, "{} Using default value of 0 to YAML_PARAM_COMPASS_DL_DELAY_NS", e.what());
+            phydriver_config.compass_dl_delay_ns = 0; 
+        }
+        try { phydriver_config.compass_ul_delay_ns = static_cast<uint32_t>(root[YAML_PARAM_COMPASS_UL_DELAY_NS]); }
+        catch (const std::exception& e) { 
+            NVLOGW_FMT(TAG, "{} Using default value of 0 to YAML_PARAM_COMPASS_UL_DELAY_NS", e.what());
+            phydriver_config.compass_ul_delay_ns = 0; 
+        }
+        try { phydriver_config.compass_trace = static_cast<uint8_t>(static_cast<uint16_t>(root[YAML_PARAM_COMPASS_TRACE])); }
+        catch (const std::exception& e) { 
+            NVLOGW_FMT(TAG, "{} Using default value of 0 to YAML_PARAM_COMPASS_TRACE", e.what());
+            phydriver_config.compass_trace = 0;
+        }
+        NVLOGC_FMT(TAG, "[COMPASS] dl_delay_ns={} ul_delay_ns={} trace={}",
+           phydriver_config.compass_dl_delay_ns, phydriver_config.compass_ul_delay_ns, phydriver_config.compass_trace);
+        /////////////////////////////////////////////////////////////////
+
         try
         {
             phydriver_config.pucch_aggr_per_ctx = static_cast<uint8_t>(static_cast<uint16_t>(root[YAML_PARAM_PUCCH_AGGR_PER_CTX]));
@@ -2104,6 +2125,14 @@ void YamlParser::print_configs() const
     NVLOGC_FMT(TAG, "max_harq_tx_count_non_bundled: {}", phydriver_config.max_harq_tx_count_non_bundled);
     NVLOGC_FMT(TAG, "ul_input_buffer_per_cell: {}", phydriver_config.ul_input_buffer_per_cell);
     NVLOGC_FMT(TAG, "ul_input_buffer_per_cell_srs: {}", phydriver_config.ul_input_buffer_per_cell_srs);
+
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    NVLOGC_FMT(TAG, "compass_dl_delay_ns: {}", phydriver_config.compass_dl_delay_ns);
+    NVLOGC_FMT(TAG, "compass_ul_delay_ns: {}", phydriver_config.compass_ul_delay_ns);
+    NVLOGC_FMT(TAG, "compass_trace: {}", phydriver_config.compass_trace);
+    /////////////////////////////////////////////////////////////////
+    
     NVLOGC_FMT(TAG, "max_ru_unhealthy_ul_slots: {}", phydriver_config.max_ru_unhealthy_ul_slots);
     NVLOGC_FMT(TAG, "srs_chest_algo_type: {}", phydriver_config.srs_chest_algo_type);
     NVLOGC_FMT(TAG, "srs_chest_tol2_normalization_algo_type: {}", phydriver_config.srs_chest_tol2_normalization_algo_type);
@@ -2806,6 +2835,13 @@ uint8_t& YamlParser::get_ul_input_buffer_per_cell() {
 uint8_t& YamlParser::get_ul_input_buffer_per_cell_srs() {
     return phydriver_config.ul_input_buffer_per_cell_srs;
 }
+
+/////////////////////////////////////////////////////////////////
+//[COMPASS]
+uint32_t& YamlParser::get_compass_dl_delay_ns() { return phydriver_config.compass_dl_delay_ns; }
+uint32_t& YamlParser::get_compass_ul_delay_ns() { return phydriver_config.compass_ul_delay_ns; }
+uint8_t&  YamlParser::get_compass_trace()       { return phydriver_config.compass_trace; }
+/////////////////////////////////////////////////////////////////
 
 uint32_t& YamlParser::get_max_ru_unhealthy_ul_slots() {
     return phydriver_config.max_ru_unhealthy_ul_slots;

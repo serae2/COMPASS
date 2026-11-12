@@ -457,6 +457,13 @@ int main(int argc,char* argv[]) {
     ctx_cfg.pucch_aggr_per_ctx = parser_cfg.get_pucch_aggr_per_ctx();
     ctx_cfg.srs_aggr_per_ctx = parser_cfg.get_srs_aggr_per_ctx();
     ctx_cfg.ul_input_buffer_per_cell_srs = parser_cfg.get_ul_input_buffer_per_cell_srs();
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    ctx_cfg.compass_dl_delay_ns = parser_cfg.get_compass_dl_delay_ns();
+    ctx_cfg.compass_ul_delay_ns = parser_cfg.get_compass_ul_delay_ns();
+    ctx_cfg.compass_trace       = parser_cfg.get_compass_trace();
+    /////////////////////////////////////////////////////////////////
+
     ctx_cfg.max_ru_unhealthy_ul_slots = parser_cfg.get_max_ru_unhealthy_ul_slots();
     ctx_cfg.ul_pcap_capture_enable = parser_cfg.get_ul_pcap_capture_enable();
     ctx_cfg.ul_pcap_capture_thread_cpu_affinity = parser_cfg.get_ul_pcap_capture_thread_cpu_affinity();

@@ -452,6 +452,13 @@ public:
     uint8_t             getUlInputBufferPerCell(void) const;
     uint8_t             getUlInputBufferPerCellSrs(void) const;
 
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    uint32_t            getCompassDlDelayNs() const;
+    uint32_t            getCompassUlDelayNs() const;
+    bool                getCompassTrace()     const;
+    /////////////////////////////////////////////////////////////////
+
     /////////////////////////////////////////////////////////////////////
     //// FhProxy
     /////////////////////////////////////////////////////////////////////
@@ -926,6 +933,13 @@ private:
     uint8_t                                prach_aggr_per_ctx;
     uint8_t                                ul_input_buffer_per_cell;
     uint8_t                                ul_input_buffer_per_cell_srs;
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    uint32_t                               compass_dl_delay_ns = 0;
+    uint32_t                               compass_ul_delay_ns = 0;
+    uint8_t                                compass_trace       = 0;
+    /////////////////////////////////////////////////////////////////
+
     uint8_t                                send_static_bfw_wt_all_cplane;
     uint32_t                               max_ru_unhealthy_ul_slots;
     uint8_t                                ul_pcap_capture_enable;

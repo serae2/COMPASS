@@ -2140,6 +2140,24 @@ int task_work_function_ul_aggr_2(Worker* worker, void* param, int first_cell, in
                 /* Process U-plane packet for PUSCH and/or PRACH */
                 if(ret_rx > 0 || fhproxy->UserPlaneCheckMsg(cell_ptr->getPeerId()))
                 {
+                    
+                    /////////////////////////////////////////////////////////////////
+                    //[COMPASS]
+                    if (pdctx->getCompassTrace()) {
+                        const auto now = Time::nowNs();
+
+                        NVLOGE_FMT(TAG, AERIAL_CUPHYDRV_API_EVENT,
+                            "[ULTRACE][FIRST_PKT_ORDER_ENABLE] target={}.{} map={} cell={} ret_rx={} now_ns={} target_t0_ns={}",
+                            sfn,
+                            slot,
+                            slot_map->getId(),
+                            cell_ptr->getPhyId(),
+                            ret_rx,
+                            now.count(),
+                            slot_map->get_t0().count());
+                    }
+                    /////////////////////////////////////////////////////////////////
+                    
                     // Enable Order Kernel
                     oentity->enableOrder(i,ORDER_KERNEL_START);
 
@@ -2180,6 +2198,23 @@ int task_work_function_ul_aggr_2(Worker* worker, void* param, int first_cell, in
                 /* Order Kernel IS completed. RX other packets */
                 if(ret_order == 1)
                 {
+                    
+                    /////////////////////////////////////////////////////////////////
+                    //[COMPASS]
+                    if (pdctx->getCompassTrace()) {
+                        const auto now = Time::nowNs();
+
+                        NVLOGE_FMT(TAG, AERIAL_CUPHYDRV_API_EVENT,
+                            "[ULTRACE][ORDER_DONE] target={}.{} map={} cell={} now_ns={} target_t0_ns={}",
+                            sfn,
+                            slot,
+                            slot_map->getId(),
+                            cell_ptr->getPhyId(),
+                            now.count(),
+                            slot_map->get_t0().count());
+                    }
+                    /////////////////////////////////////////////////////////////////
+                    
                     slot_map->timings.end_t_ul_order     = Time::nowNs();
 
                     // Free Umsgs

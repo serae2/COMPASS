@@ -997,7 +997,39 @@ int PhyPuschAggr::run(cuphyPuschRunPhase_t runPhase)
     if((getSetupStatus() == CH_SETUP_DONE_NO_ERROR))
     {
         //std::this_thread::sleep_for(std::chrono::microseconds(150));
+        
+        /////////////////////////////////////////////////////////////////
+        //[COMPASS]
+        const auto submit_begin = Time::nowNs();
+
+        if (pdctx->getCompassTrace()) {
+            NVLOGE_FMT(TAG,  AERIAL_CUPHY_API_EVENT,
+                "[ULTRACE][PUSCH_RUN_SUBMIT_BEGIN] target={}.{} pusch_id={} phase={} now_ns={}",
+                aggr_slot_params->si->sfn_,
+                aggr_slot_params->si->slot_,
+                this_id,
+                static_cast<int>(runPhase),
+                submit_begin.count());
+        }
+        /////////////////////////////////////////////////////////////////
+
         cuphyStatus_t runStatus = cuphyRunPuschRx(puschRxHndl, runPhase);
+
+        /////////////////////////////////////////////////////////////////
+        //[COMPASS]
+        if (pdctx->getCompassTrace()) {
+            NVLOGE_FMT(TAG, AERIAL_CUPHY_API_EVENT,
+                "[ULTRACE][PUSCH_RUN_SUBMIT_END] target={}.{} pusch_id={} phase={} status={} now_ns={} host_submit_us={}",
+                aggr_slot_params->si->sfn_,
+                aggr_slot_params->si->slot_,
+                this_id,
+                static_cast<int>(runPhase),
+                runStatus,
+                Time::nowNs().count(),
+                (Time::nowNs() - submit_begin).count() / 1000.0);
+        }
+        /////////////////////////////////////////////////////////////////
+
         if(runStatus != CUPHY_STATUS_SUCCESS)
         {
             NVLOGE_FMT(TAG, AERIAL_CUPHY_API_EVENT, "cuphyRunPuschRx returned error {}", runStatus);
@@ -1515,6 +1547,15 @@ int PhyPuschAggr::callback(std::array<uint8_t,UL_MAX_CELLS_PER_SLOT>& cell_timeo
     NVLOGD_FMT(TAG, "PhyPuschAggr{} SFN {}.{}: callback cnt_used={} hb_slot.size={}",
             this_id, si->sfn_, si->slot_, cnt_used, hq_buffer_counter);
 
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    if (pdctx->getCompassTrace()) {
+    NVLOGE_FMT(TAG, AERIAL_CUPHYDRV_API_EVENT,
+        "[ULTRACE][PUSCH_CALLBACK] target={}.{} pusch_id={} tb_crc_errors={} now_ns={}",
+        si->sfn_, si->slot_, this_id, nTbCrcErrors, Time::nowNs().count());
+    }
+    /////////////////////////////////////////////////////////////////
+    
     if(pdctx->getUlCb(ul_cb))
     {
         NVLOGD_FMT(TAG, "Calling UL Aggr callback");

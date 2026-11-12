@@ -1,0 +1,564 @@
+[2026-10-26 11:48:58.936 Server   489] Startup
+[2026-10-26 11:48:58.936 Server   489] Connecting to control daemon on socket: ./control
+[2026-10-26 11:48:58.936 Server   489] Initializing server process
+[2026-10-26 11:48:58.947 Server   489] Creating server context on device 0 (NVIDIA GH200 480GB)
+[2026-10-26 11:48:59.056 Server   489] Created anonymous shared memory region mps.shm.1003.489
+[2026-10-26 11:48:59.056 Server   489] CUDA MPS Server for Linux/Unix. Binary version: 13000
+[2026-10-26 11:48:59.056 Server   489] Display Driver version: 580
+[2026-10-26 11:48:59.056 Server   489] Active Threads Percentage set to 100.0
+[2026-10-26 11:48:59.056 Server   489] Server Priority set to 0
+[2026-10-26 11:48:59.056 Server   489] Server has started
+[2026-10-26 11:48:59.056 Server   489] Received new client request from PID 485
+[2026-10-26 11:48:59.056 Server   489] Priority level of client {485} is: 0 (NORMAL)
+[2026-10-26 11:48:59.056 Server   489] Client {PID: 485, Context ID: 0} connected
+[2026-10-26 11:48:59.056 Server   489] Creating worker thread for client {PID: 485, Context ID: 0}
+[2026-10-26 11:48:59.079 Server   489] Received new client request from PID 485
+[2026-10-26 11:48:59.079 Server   489] Priority level of client {485} is: 0 (NORMAL)
+[2026-10-26 11:48:59.079 Server   489] Client {PID: 485, Context ID: 1} connected
+[2026-10-26 11:48:59.079 Server   489] Creating worker thread for client {PID: 485, Context ID: 1}
+[2026-10-26 11:48:59.079 Server   489] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:48:59.079 Server   489] Status of client {PID: 485, Context ID: 1} is ACTIVE
+[2026-10-26 11:48:59.080 Client   485] Static partitioning mode disabled
+[2026-10-26 11:48:59.348 Server   489] Received new client request from PID 485
+[2026-10-26 11:48:59.348 Server   489] Priority level of client {485} is: 0 (NORMAL)
+[2026-10-26 11:48:59.348 Server   489] Client {PID: 485, Context ID: 2} connected
+[2026-10-26 11:48:59.348 Server   489] Creating worker thread for client {PID: 485, Context ID: 2}
+[2026-10-26 11:48:59.348 Server   489] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:48:59.348 Server   489] Status of client {PID: 485, Context ID: 2} is ACTIVE
+[2026-10-26 11:48:59.349 Client   485] Static partitioning mode disabled
+[2026-10-26 11:48:59.670 Server   489] Received new client request from PID 485
+[2026-10-26 11:48:59.670 Server   489] Priority level of client {485} is: 0 (NORMAL)
+[2026-10-26 11:48:59.670 Server   489] Client {PID: 485, Context ID: 3} connected
+[2026-10-26 11:48:59.670 Server   489] Creating worker thread for client {PID: 485, Context ID: 3}
+[2026-10-26 11:48:59.670 Server   489] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:48:59.670 Server   489] Status of client {PID: 485, Context ID: 3} is ACTIVE
+[2026-10-26 11:48:59.672 Client   485] Static partitioning mode disabled
+[2026-10-26 11:48:59.988 Server   489] Received new client request from PID 485
+[2026-10-26 11:48:59.988 Server   489] Priority level of client {485} is: 0 (NORMAL)
+[2026-10-26 11:48:59.988 Server   489] Creating worker thread for client {PID: 485, Context ID: 4}
+[2026-10-26 11:48:59.988 Server   489] Client {PID: 485, Context ID: 4} connected
+[2026-10-26 11:48:59.988 Server   489] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:48:59.988 Server   489] Status of client {PID: 485, Context ID: 4} is ACTIVE
+[2026-10-26 11:48:59.990 Client   485] Static partitioning mode disabled
+[2026-10-26 11:49:00.341 Server   489] Received new client request from PID 485
+[2026-10-26 11:49:00.341 Server   489] Priority level of client {485} is: 0 (NORMAL)
+[2026-10-26 11:49:00.341 Server   489] Client {PID: 485, Context ID: 5} connected
+[2026-10-26 11:49:00.341 Server   489] Creating worker thread for client {PID: 485, Context ID: 5}
+[2026-10-26 11:49:00.341 Server   489] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:00.341 Server   489] Status of client {PID: 485, Context ID: 5} is ACTIVE
+[2026-10-26 11:49:00.343 Client   485] Static partitioning mode disabled
+[2026-10-26 11:49:00.731 Server   489] Received new client request from PID 485
+[2026-10-26 11:49:00.731 Server   489] Priority level of client {485} is: 0 (NORMAL)
+[2026-10-26 11:49:00.731 Server   489] Client {PID: 485, Context ID: 6} connected
+[2026-10-26 11:49:00.731 Server   489] Creating worker thread for client {PID: 485, Context ID: 6}
+[2026-10-26 11:49:00.731 Server   489] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:00.731 Server   489] Status of client {PID: 485, Context ID: 6} is ACTIVE
+[2026-10-26 11:49:00.733 Client   485] Static partitioning mode disabled
+[2026-10-26 11:49:01.177 Server   489] Received new client request from PID 485
+[2026-10-26 11:49:01.177 Server   489] Priority level of client {485} is: 0 (NORMAL)
+[2026-10-26 11:49:01.177 Server   489] Client {PID: 485, Context ID: 7} connected
+[2026-10-26 11:49:01.177 Server   489] Creating worker thread for client {PID: 485, Context ID: 7}
+[2026-10-26 11:49:01.177 Server   489] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:01.177 Server   489] Failed to accept new client - requested compute connections use (20) + connections already in use (120) exceeds the limit of (120)
+[2026-10-26 11:49:01.177 Server   489] Client process 485 disconnected
+[2026-10-26 11:49:01.235 Server   489] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 485, Context ID: 6} exit
+[2026-10-26 11:49:01.235 Server   489] Client {PID: 485, Context ID: 6} exiting. Number of active client contexts is 5.
+[2026-10-26 11:49:01.235 Server   489] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 485, Context ID: 4} exit
+[2026-10-26 11:49:01.235 Server   489] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 485, Context ID: 5} exit
+[2026-10-26 11:49:01.235 Server   489] Client {PID: 485, Context ID: 5} exiting. Number of active client contexts is 4.
+[2026-10-26 11:49:01.235 Server   489] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 485, Context ID: 3} exit
+[2026-10-26 11:49:01.235 Server   489] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 485, Context ID: 1} exit
+[2026-10-26 11:49:01.235 Server   489] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 485, Context ID: 2} exit
+[2026-10-26 11:49:01.235 Server   489] Client {PID: 485, Context ID: 1} exiting. Number of active client contexts is 3.
+[2026-10-26 11:49:01.235 Server   489] Client {PID: 485, Context ID: 3} exiting. Number of active client contexts is 2.
+[2026-10-26 11:49:01.235 Server   489] Client {PID: 485, Context ID: 2} exiting. Number of active client contexts is 1.
+[2026-10-26 11:49:01.235 Server   489] Client {PID: 485, Context ID: 4} exiting. Number of active client contexts is 0.
+[2026-10-26 11:49:01.753 Server   489] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 485, Context ID: 0} exit
+[2026-10-26 11:49:01.753 Server   489] Client process 485 disconnected
+[2026-10-26 11:49:02.176 Server   489] Server has been notified to shutdown
+[2026-10-26 11:49:02.176 Server   489] Waiting for current clients to finish
+[2026-10-26 11:49:02.176 Server   489] Exiting
+[2026-10-26 11:49:38.775 Server   119] Startup
+[2026-10-26 11:49:38.775 Server   119] Connecting to control daemon on socket: ./control
+[2026-10-26 11:49:38.775 Server   119] Initializing server process
+[2026-10-26 11:49:38.786 Server   119] Creating server context on device 0 (NVIDIA GH200 480GB)
+[2026-10-26 11:49:38.893 Server   119] Created anonymous shared memory region mps.shm.1003.119
+[2026-10-26 11:49:38.893 Server   119] CUDA MPS Server for Linux/Unix. Binary version: 13000
+[2026-10-26 11:49:38.893 Server   119] Display Driver version: 580
+[2026-10-26 11:49:38.893 Server   119] Active Threads Percentage set to 100.0
+[2026-10-26 11:49:38.893 Server   119] Server Priority set to 0
+[2026-10-26 11:49:38.893 Server   119] Server has started
+[2026-10-26 11:49:38.893 Server   119] Received new client request from PID 115
+[2026-10-26 11:49:38.893 Server   119] Priority level of client {115} is: 0 (NORMAL)
+[2026-10-26 11:49:38.893 Server   119] Client {PID: 115, Context ID: 0} connected
+[2026-10-26 11:49:38.893 Server   119] Creating worker thread for client {PID: 115, Context ID: 0}
+[2026-10-26 11:49:38.913 Server   119] Received new client request from PID 115
+[2026-10-26 11:49:38.913 Server   119] Priority level of client {115} is: 0 (NORMAL)
+[2026-10-26 11:49:38.913 Server   119] Client {PID: 115, Context ID: 1} connected
+[2026-10-26 11:49:38.913 Server   119] Creating worker thread for client {PID: 115, Context ID: 1}
+[2026-10-26 11:49:38.913 Server   119] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:38.913 Server   119] Status of client {PID: 115, Context ID: 1} is ACTIVE
+[2026-10-26 11:49:38.913 Client   115] Static partitioning mode disabled
+[2026-10-26 11:49:39.181 Server   119] Received new client request from PID 115
+[2026-10-26 11:49:39.181 Server   119] Priority level of client {115} is: 0 (NORMAL)
+[2026-10-26 11:49:39.181 Server   119] Creating worker thread for client {PID: 115, Context ID: 2}
+[2026-10-26 11:49:39.181 Server   119] Client {PID: 115, Context ID: 2} connected
+[2026-10-26 11:49:39.181 Server   119] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:39.181 Server   119] Status of client {PID: 115, Context ID: 2} is ACTIVE
+[2026-10-26 11:49:39.182 Client   115] Static partitioning mode disabled
+[2026-10-26 11:49:39.502 Server   119] Received new client request from PID 115
+[2026-10-26 11:49:39.502 Server   119] Priority level of client {115} is: 0 (NORMAL)
+[2026-10-26 11:49:39.502 Server   119] Client {PID: 115, Context ID: 3} connected
+[2026-10-26 11:49:39.502 Server   119] Creating worker thread for client {PID: 115, Context ID: 3}
+[2026-10-26 11:49:39.502 Server   119] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:39.502 Server   119] Status of client {PID: 115, Context ID: 3} is ACTIVE
+[2026-10-26 11:49:39.504 Client   115] Static partitioning mode disabled
+[2026-10-26 11:49:39.818 Server   119] Received new client request from PID 115
+[2026-10-26 11:49:39.818 Server   119] Priority level of client {115} is: 0 (NORMAL)
+[2026-10-26 11:49:39.819 Server   119] Client {PID: 115, Context ID: 4} connected
+[2026-10-26 11:49:39.819 Server   119] Creating worker thread for client {PID: 115, Context ID: 4}
+[2026-10-26 11:49:39.819 Server   119] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:39.819 Server   119] Status of client {PID: 115, Context ID: 4} is ACTIVE
+[2026-10-26 11:49:39.820 Client   115] Static partitioning mode disabled
+[2026-10-26 11:49:40.171 Server   119] Received new client request from PID 115
+[2026-10-26 11:49:40.171 Server   119] Priority level of client {115} is: 0 (NORMAL)
+[2026-10-26 11:49:40.171 Server   119] Client {PID: 115, Context ID: 5} connected
+[2026-10-26 11:49:40.171 Server   119] Creating worker thread for client {PID: 115, Context ID: 5}
+[2026-10-26 11:49:40.171 Server   119] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:40.171 Server   119] Status of client {PID: 115, Context ID: 5} is ACTIVE
+[2026-10-26 11:49:40.173 Client   115] Static partitioning mode disabled
+[2026-10-26 11:49:40.562 Server   119] Received new client request from PID 115
+[2026-10-26 11:49:40.562 Server   119] Priority level of client {115} is: 0 (NORMAL)
+[2026-10-26 11:49:40.562 Server   119] Client {PID: 115, Context ID: 6} connected
+[2026-10-26 11:49:40.562 Server   119] Creating worker thread for client {PID: 115, Context ID: 6}
+[2026-10-26 11:49:40.562 Server   119] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:40.562 Server   119] Status of client {PID: 115, Context ID: 6} is ACTIVE
+[2026-10-26 11:49:40.564 Client   115] Static partitioning mode disabled
+[2026-10-26 11:49:41.009 Server   119] Received new client request from PID 115
+[2026-10-26 11:49:41.009 Server   119] Priority level of client {115} is: 0 (NORMAL)
+[2026-10-26 11:49:41.009 Server   119] Client {PID: 115, Context ID: 7} connected
+[2026-10-26 11:49:41.009 Server   119] Creating worker thread for client {PID: 115, Context ID: 7}
+[2026-10-26 11:49:41.009 Server   119] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:49:41.009 Server   119] Failed to accept new client - requested compute connections use (20) + connections already in use (120) exceeds the limit of (120)
+[2026-10-26 11:49:41.009 Server   119] Client process 115 disconnected
+[2026-10-26 11:49:41.067 Server   119] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 115, Context ID: 6} exit
+[2026-10-26 11:49:41.067 Server   119] Client {PID: 115, Context ID: 6} exiting. Number of active client contexts is 5.
+[2026-10-26 11:49:41.067 Server   119] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 115, Context ID: 4} exit
+[2026-10-26 11:49:41.067 Server   119] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 115, Context ID: 5} exit
+[2026-10-26 11:49:41.067 Server   119] Client {PID: 115, Context ID: 5} exiting. Number of active client contexts is 4.
+[2026-10-26 11:49:41.067 Server   119] Client {PID: 115, Context ID: 4} exiting. Number of active client contexts is 3.
+[2026-10-26 11:49:41.067 Server   119] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 115, Context ID: 3} exit
+[2026-10-26 11:49:41.067 Server   119] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 115, Context ID: 2} exit
+[2026-10-26 11:49:41.067 Server   119] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 115, Context ID: 1} exit
+[2026-10-26 11:49:41.067 Server   119] Client {PID: 115, Context ID: 3} exiting. Number of active client contexts is 2.
+[2026-10-26 11:49:41.067 Server   119] Client {PID: 115, Context ID: 2} exiting. Number of active client contexts is 1.
+[2026-10-26 11:49:41.067 Server   119] Client {PID: 115, Context ID: 1} exiting. Number of active client contexts is 0.
+[2026-10-26 11:49:41.582 Server   119] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 115, Context ID: 0} exit
+[2026-10-26 11:49:41.582 Server   119] Client process 115 disconnected
+[2026-10-26 11:49:42.006 Server   119] Server has been notified to shutdown
+[2026-10-26 11:49:42.006 Server   119] Waiting for current clients to finish
+[2026-10-26 11:49:42.007 Server   119] Exiting
+[2026-10-26 11:50:56.658 Server   241] Startup
+[2026-10-26 11:50:56.658 Server   241] Connecting to control daemon on socket: ./control
+[2026-10-26 11:50:56.658 Server   241] Initializing server process
+[2026-10-26 11:50:56.669 Server   241] Creating server context on device 0 (NVIDIA GH200 480GB)
+[2026-10-26 11:50:56.776 Server   241] Created anonymous shared memory region mps.shm.1003.241
+[2026-10-26 11:50:56.776 Server   241] CUDA MPS Server for Linux/Unix. Binary version: 13000
+[2026-10-26 11:50:56.776 Server   241] Display Driver version: 580
+[2026-10-26 11:50:56.776 Server   241] Active Threads Percentage set to 100.0
+[2026-10-26 11:50:56.776 Server   241] Server Priority set to 0
+[2026-10-26 11:50:56.776 Server   241] Server has started
+[2026-10-26 11:50:56.776 Server   241] Received new client request from PID 237
+[2026-10-26 11:50:56.776 Server   241] Priority level of client {237} is: 0 (NORMAL)
+[2026-10-26 11:50:56.776 Server   241] Client {PID: 237, Context ID: 0} connected
+[2026-10-26 11:50:56.776 Server   241] Creating worker thread for client {PID: 237, Context ID: 0}
+[2026-10-26 11:50:56.799 Server   241] Received new client request from PID 237
+[2026-10-26 11:50:56.799 Server   241] Priority level of client {237} is: 0 (NORMAL)
+[2026-10-26 11:50:56.799 Server   241] Client {PID: 237, Context ID: 1} connected
+[2026-10-26 11:50:56.799 Server   241] Creating worker thread for client {PID: 237, Context ID: 1}
+[2026-10-26 11:50:56.799 Server   241] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:50:56.799 Server   241] Status of client {PID: 237, Context ID: 1} is ACTIVE
+[2026-10-26 11:50:56.800 Client   237] Static partitioning mode disabled
+[2026-10-26 11:50:57.068 Server   241] Received new client request from PID 237
+[2026-10-26 11:50:57.068 Server   241] Priority level of client {237} is: 0 (NORMAL)
+[2026-10-26 11:50:57.068 Server   241] Client {PID: 237, Context ID: 2} connected
+[2026-10-26 11:50:57.068 Server   241] Creating worker thread for client {PID: 237, Context ID: 2}
+[2026-10-26 11:50:57.068 Server   241] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:50:57.068 Server   241] Status of client {PID: 237, Context ID: 2} is ACTIVE
+[2026-10-26 11:50:57.069 Client   237] Static partitioning mode disabled
+[2026-10-26 11:50:57.414 Server   241] Received new client request from PID 237
+[2026-10-26 11:50:57.414 Server   241] Priority level of client {237} is: 0 (NORMAL)
+[2026-10-26 11:50:57.414 Server   241] Client {PID: 237, Context ID: 3} connected
+[2026-10-26 11:50:57.414 Server   241] Creating worker thread for client {PID: 237, Context ID: 3}
+[2026-10-26 11:50:57.414 Server   241] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:50:57.414 Server   241] Status of client {PID: 237, Context ID: 3} is ACTIVE
+[2026-10-26 11:50:57.416 Client   237] Static partitioning mode disabled
+[2026-10-26 11:50:57.731 Server   241] Received new client request from PID 237
+[2026-10-26 11:50:57.731 Server   241] Priority level of client {237} is: 0 (NORMAL)
+[2026-10-26 11:50:57.731 Server   241] Client {PID: 237, Context ID: 4} connected
+[2026-10-26 11:50:57.731 Server   241] Creating worker thread for client {PID: 237, Context ID: 4}
+[2026-10-26 11:50:57.731 Server   241] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:50:57.731 Server   241] Status of client {PID: 237, Context ID: 4} is ACTIVE
+[2026-10-26 11:50:57.733 Client   237] Static partitioning mode disabled
+[2026-10-26 11:50:58.085 Server   241] Received new client request from PID 237
+[2026-10-26 11:50:58.085 Server   241] Priority level of client {237} is: 0 (NORMAL)
+[2026-10-26 11:50:58.085 Server   241] Client {PID: 237, Context ID: 5} connected
+[2026-10-26 11:50:58.085 Server   241] Creating worker thread for client {PID: 237, Context ID: 5}
+[2026-10-26 11:50:58.085 Server   241] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:50:58.085 Server   241] Status of client {PID: 237, Context ID: 5} is ACTIVE
+[2026-10-26 11:50:58.087 Client   237] Static partitioning mode disabled
+[2026-10-26 11:50:58.473 Server   241] Received new client request from PID 237
+[2026-10-26 11:50:58.473 Server   241] Priority level of client {237} is: 0 (NORMAL)
+[2026-10-26 11:50:58.473 Server   241] Client {PID: 237, Context ID: 6} connected
+[2026-10-26 11:50:58.473 Server   241] Creating worker thread for client {PID: 237, Context ID: 6}
+[2026-10-26 11:50:58.473 Server   241] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:50:58.473 Server   241] Status of client {PID: 237, Context ID: 6} is ACTIVE
+[2026-10-26 11:50:58.476 Client   237] Static partitioning mode disabled
+[2026-10-26 11:50:58.933 Server   241] Received new client request from PID 237
+[2026-10-26 11:50:58.933 Server   241] Priority level of client {237} is: 0 (NORMAL)
+[2026-10-26 11:50:58.933 Server   241] Creating worker thread for client {PID: 237, Context ID: 7}
+[2026-10-26 11:50:58.933 Server   241] Client {PID: 237, Context ID: 7} connected
+[2026-10-26 11:50:58.933 Server   241] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:50:58.933 Server   241] Failed to accept new client - requested compute connections use (20) + connections already in use (120) exceeds the limit of (120)
+[2026-10-26 11:50:58.933 Server   241] Client process 237 disconnected
+[2026-10-26 11:50:58.990 Server   241] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 237, Context ID: 6} exit
+[2026-10-26 11:50:58.990 Server   241] Client {PID: 237, Context ID: 6} exiting. Number of active client contexts is 5.
+[2026-10-26 11:50:58.990 Server   241] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 237, Context ID: 5} exit
+[2026-10-26 11:50:58.990 Server   241] Client {PID: 237, Context ID: 5} exiting. Number of active client contexts is 4.
+[2026-10-26 11:50:58.990 Server   241] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 237, Context ID: 3} exit
+[2026-10-26 11:50:58.990 Server   241] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 237, Context ID: 4} exit
+[2026-10-26 11:50:58.990 Server   241] Client {PID: 237, Context ID: 4} exiting. Number of active client contexts is 3.
+[2026-10-26 11:50:58.990 Server   241] Client {PID: 237, Context ID: 3} exiting. Number of active client contexts is 2.
+[2026-10-26 11:50:58.990 Server   241] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 237, Context ID: 2} exit
+[2026-10-26 11:50:58.990 Server   241] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 237, Context ID: 1} exit
+[2026-10-26 11:50:58.990 Server   241] Client {PID: 237, Context ID: 2} exiting. Number of active client contexts is 1.
+[2026-10-26 11:50:58.990 Server   241] Client {PID: 237, Context ID: 1} exiting. Number of active client contexts is 0.
+[2026-10-26 11:50:59.499 Server   241] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 237, Context ID: 0} exit
+[2026-10-26 11:50:59.499 Server   241] Client process 237 disconnected
+[2026-10-26 11:50:59.923 Server   241] Server has been notified to shutdown
+[2026-10-26 11:50:59.923 Server   241] Waiting for current clients to finish
+[2026-10-26 11:50:59.923 Server   241] Exiting
+[2026-10-26 11:52:42.215 Server   444] Startup
+[2026-10-26 11:52:42.215 Server   444] Connecting to control daemon on socket: ./control
+[2026-10-26 11:52:42.215 Server   444] Initializing server process
+[2026-10-26 11:52:42.227 Server   444] Creating server context on device 0 (NVIDIA GH200 480GB)
+[2026-10-26 11:52:42.334 Server   444] Created anonymous shared memory region mps.shm.1003.444
+[2026-10-26 11:52:42.334 Server   444] CUDA MPS Server for Linux/Unix. Binary version: 13000
+[2026-10-26 11:52:42.334 Server   444] Display Driver version: 580
+[2026-10-26 11:52:42.334 Server   444] Active Threads Percentage set to 100.0
+[2026-10-26 11:52:42.334 Server   444] Server Priority set to 0
+[2026-10-26 11:52:42.334 Server   444] Server has started
+[2026-10-26 11:52:42.334 Server   444] Received new client request from PID 440
+[2026-10-26 11:52:42.334 Server   444] Priority level of client {440} is: 0 (NORMAL)
+[2026-10-26 11:52:42.334 Server   444] Client {PID: 440, Context ID: 0} connected
+[2026-10-26 11:52:42.334 Server   444] Creating worker thread for client {PID: 440, Context ID: 0}
+[2026-10-26 11:52:42.353 Server   444] Received new client request from PID 440
+[2026-10-26 11:52:42.353 Server   444] Priority level of client {440} is: 0 (NORMAL)
+[2026-10-26 11:52:42.353 Server   444] Client {PID: 440, Context ID: 1} connected
+[2026-10-26 11:52:42.353 Server   444] Creating worker thread for client {PID: 440, Context ID: 1}
+[2026-10-26 11:52:42.353 Server   444] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:52:42.353 Server   444] Status of client {PID: 440, Context ID: 1} is ACTIVE
+[2026-10-26 11:52:42.353 Client   440] Static partitioning mode disabled
+[2026-10-26 11:52:42.596 Server   444] Received new client request from PID 440
+[2026-10-26 11:52:42.596 Server   444] Priority level of client {440} is: 0 (NORMAL)
+[2026-10-26 11:52:42.596 Server   444] Client {PID: 440, Context ID: 2} connected
+[2026-10-26 11:52:42.596 Server   444] Creating worker thread for client {PID: 440, Context ID: 2}
+[2026-10-26 11:52:42.596 Server   444] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:52:42.596 Server   444] Status of client {PID: 440, Context ID: 2} is ACTIVE
+[2026-10-26 11:52:42.597 Client   440] Static partitioning mode disabled
+[2026-10-26 11:52:42.922 Server   444] Received new client request from PID 440
+[2026-10-26 11:52:42.922 Server   444] Priority level of client {440} is: 0 (NORMAL)
+[2026-10-26 11:52:42.922 Server   444] Client {PID: 440, Context ID: 3} connected
+[2026-10-26 11:52:42.922 Server   444] Creating worker thread for client {PID: 440, Context ID: 3}
+[2026-10-26 11:52:42.922 Server   444] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:52:42.922 Server   444] Status of client {PID: 440, Context ID: 3} is ACTIVE
+[2026-10-26 11:52:42.924 Client   440] Static partitioning mode disabled
+[2026-10-26 11:52:43.238 Server   444] Received new client request from PID 440
+[2026-10-26 11:52:43.238 Server   444] Priority level of client {440} is: 0 (NORMAL)
+[2026-10-26 11:52:43.238 Server   444] Client {PID: 440, Context ID: 4} connected
+[2026-10-26 11:52:43.238 Server   444] Creating worker thread for client {PID: 440, Context ID: 4}
+[2026-10-26 11:52:43.238 Server   444] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:52:43.238 Server   444] Status of client {PID: 440, Context ID: 4} is ACTIVE
+[2026-10-26 11:52:43.240 Client   440] Static partitioning mode disabled
+[2026-10-26 11:52:43.590 Server   444] Received new client request from PID 440
+[2026-10-26 11:52:43.590 Server   444] Priority level of client {440} is: 0 (NORMAL)
+[2026-10-26 11:52:43.590 Server   444] Client {PID: 440, Context ID: 5} connected
+[2026-10-26 11:52:43.590 Server   444] Creating worker thread for client {PID: 440, Context ID: 5}
+[2026-10-26 11:52:43.590 Server   444] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:52:43.590 Server   444] Status of client {PID: 440, Context ID: 5} is ACTIVE
+[2026-10-26 11:52:43.592 Client   440] Static partitioning mode disabled
+[2026-10-26 11:52:43.981 Server   444] Received new client request from PID 440
+[2026-10-26 11:52:43.981 Server   444] Priority level of client {440} is: 0 (NORMAL)
+[2026-10-26 11:52:43.981 Server   444] Creating worker thread for client {PID: 440, Context ID: 6}
+[2026-10-26 11:52:43.981 Server   444] Client {PID: 440, Context ID: 6} connected
+[2026-10-26 11:52:43.981 Server   444] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:52:43.981 Server   444] Status of client {PID: 440, Context ID: 6} is ACTIVE
+[2026-10-26 11:52:43.983 Client   440] Static partitioning mode disabled
+[2026-10-26 11:52:44.429 Server   444] Received new client request from PID 440
+[2026-10-26 11:52:44.429 Server   444] Priority level of client {440} is: 0 (NORMAL)
+[2026-10-26 11:52:44.429 Server   444] Client {PID: 440, Context ID: 7} connected
+[2026-10-26 11:52:44.429 Server   444] Creating worker thread for client {PID: 440, Context ID: 7}
+[2026-10-26 11:52:44.429 Server   444] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 11:52:44.429 Server   444] Failed to accept new client - requested compute connections use (20) + connections already in use (120) exceeds the limit of (120)
+[2026-10-26 11:52:44.429 Server   444] Client process 440 disconnected
+[2026-10-26 11:52:44.487 Server   444] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 440, Context ID: 6} exit
+[2026-10-26 11:52:44.487 Server   444] Client {PID: 440, Context ID: 6} exiting. Number of active client contexts is 5.
+[2026-10-26 11:52:44.487 Server   444] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 440, Context ID: 4} exit
+[2026-10-26 11:52:44.487 Server   444] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 440, Context ID: 5} exit
+[2026-10-26 11:52:44.487 Server   444] Client {PID: 440, Context ID: 5} exiting. Number of active client contexts is 4.
+[2026-10-26 11:52:44.487 Server   444] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 440, Context ID: 2} exit
+[2026-10-26 11:52:44.487 Server   444] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 440, Context ID: 3} exit
+[2026-10-26 11:52:44.487 Server   444] Client {PID: 440, Context ID: 4} exiting. Number of active client contexts is 3.
+[2026-10-26 11:52:44.487 Server   444] Client {PID: 440, Context ID: 2} exiting. Number of active client contexts is 2.
+[2026-10-26 11:52:44.487 Server   444] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 440, Context ID: 1} exit
+[2026-10-26 11:52:44.487 Server   444] Client {PID: 440, Context ID: 3} exiting. Number of active client contexts is 1.
+[2026-10-26 11:52:44.487 Server   444] Client {PID: 440, Context ID: 1} exiting. Number of active client contexts is 0.
+[2026-10-26 11:52:44.998 Server   444] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 440, Context ID: 0} exit
+[2026-10-26 11:52:44.998 Server   444] Client process 440 disconnected
+[2026-10-26 11:52:45.416 Server   444] Server has been notified to shutdown
+[2026-10-26 11:52:45.416 Server   444] Waiting for current clients to finish
+[2026-10-26 11:52:45.416 Server   444] Exiting
+[2026-10-26 12:01:16.937 Server 25606] Startup
+[2026-10-26 12:01:16.937 Server 25606] Connecting to control daemon on socket: ./control
+[2026-10-26 12:01:16.937 Server 25606] Initializing server process
+[2026-10-26 12:01:16.948 Server 25606] Creating server context on device 0 (NVIDIA GH200 480GB)
+[2026-10-26 12:01:17.055 Server 25606] Created anonymous shared memory region mps.shm.1003.25606
+[2026-10-26 12:01:17.055 Server 25606] CUDA MPS Server for Linux/Unix. Binary version: 13000
+[2026-10-26 12:01:17.055 Server 25606] Display Driver version: 580
+[2026-10-26 12:01:17.055 Server 25606] Active Threads Percentage set to 100.0
+[2026-10-26 12:01:17.055 Server 25606] Server Priority set to 0
+[2026-10-26 12:01:17.055 Server 25606] Server has started
+[2026-10-26 12:01:17.055 Server 25606] Received new client request from PID 25602
+[2026-10-26 12:01:17.055 Server 25606] Priority level of client {25602} is: 0 (NORMAL)
+[2026-10-26 12:01:17.055 Server 25606] Client {PID: 25602, Context ID: 0} connected
+[2026-10-26 12:01:17.055 Server 25606] Creating worker thread for client {PID: 25602, Context ID: 0}
+[2026-10-26 12:01:17.074 Server 25606] Received new client request from PID 25602
+[2026-10-26 12:01:17.074 Server 25606] Priority level of client {25602} is: 0 (NORMAL)
+[2026-10-26 12:01:17.074 Server 25606] Client {PID: 25602, Context ID: 1} connected
+[2026-10-26 12:01:17.074 Server 25606] Creating worker thread for client {PID: 25602, Context ID: 1}
+[2026-10-26 12:01:17.074 Server 25606] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:01:17.074 Server 25606] Status of client {PID: 25602, Context ID: 1} is ACTIVE
+[2026-10-26 12:01:17.075 Client 25602] Static partitioning mode disabled
+[2026-10-26 12:01:17.318 Server 25606] Received new client request from PID 25602
+[2026-10-26 12:01:17.318 Server 25606] Priority level of client {25602} is: 0 (NORMAL)
+[2026-10-26 12:01:17.318 Server 25606] Client {PID: 25602, Context ID: 2} connected
+[2026-10-26 12:01:17.318 Server 25606] Creating worker thread for client {PID: 25602, Context ID: 2}
+[2026-10-26 12:01:17.318 Server 25606] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:01:17.318 Server 25606] Status of client {PID: 25602, Context ID: 2} is ACTIVE
+[2026-10-26 12:01:17.319 Client 25602] Static partitioning mode disabled
+[2026-10-26 12:01:17.642 Server 25606] Received new client request from PID 25602
+[2026-10-26 12:01:17.642 Server 25606] Priority level of client {25602} is: 0 (NORMAL)
+[2026-10-26 12:01:17.642 Server 25606] Client {PID: 25602, Context ID: 3} connected
+[2026-10-26 12:01:17.642 Server 25606] Creating worker thread for client {PID: 25602, Context ID: 3}
+[2026-10-26 12:01:17.642 Server 25606] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:01:17.642 Server 25606] Status of client {PID: 25602, Context ID: 3} is ACTIVE
+[2026-10-26 12:01:17.644 Client 25602] Static partitioning mode disabled
+[2026-10-26 12:01:17.959 Server 25606] Received new client request from PID 25602
+[2026-10-26 12:01:17.959 Server 25606] Priority level of client {25602} is: 0 (NORMAL)
+[2026-10-26 12:01:17.959 Server 25606] Client {PID: 25602, Context ID: 4} connected
+[2026-10-26 12:01:17.959 Server 25606] Creating worker thread for client {PID: 25602, Context ID: 4}
+[2026-10-26 12:01:17.959 Server 25606] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:01:17.959 Server 25606] Status of client {PID: 25602, Context ID: 4} is ACTIVE
+[2026-10-26 12:01:17.961 Client 25602] Static partitioning mode disabled
+[2026-10-26 12:01:18.310 Server 25606] Received new client request from PID 25602
+[2026-10-26 12:01:18.310 Server 25606] Priority level of client {25602} is: 0 (NORMAL)
+[2026-10-26 12:01:18.310 Server 25606] Client {PID: 25602, Context ID: 5} connected
+[2026-10-26 12:01:18.310 Server 25606] Creating worker thread for client {PID: 25602, Context ID: 5}
+[2026-10-26 12:01:18.310 Server 25606] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:01:18.310 Server 25606] Status of client {PID: 25602, Context ID: 5} is ACTIVE
+[2026-10-26 12:01:18.312 Client 25602] Static partitioning mode disabled
+[2026-10-26 12:01:18.699 Server 25606] Received new client request from PID 25602
+[2026-10-26 12:01:18.699 Server 25606] Priority level of client {25602} is: 0 (NORMAL)
+[2026-10-26 12:01:18.699 Server 25606] Client {PID: 25602, Context ID: 6} connected
+[2026-10-26 12:01:18.699 Server 25606] Creating worker thread for client {PID: 25602, Context ID: 6}
+[2026-10-26 12:01:18.699 Server 25606] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:01:18.699 Server 25606] Status of client {PID: 25602, Context ID: 6} is ACTIVE
+[2026-10-26 12:01:18.702 Client 25602] Static partitioning mode disabled
+[2026-10-26 12:01:19.145 Server 25606] Received new client request from PID 25602
+[2026-10-26 12:01:19.145 Server 25606] Priority level of client {25602} is: 0 (NORMAL)
+[2026-10-26 12:01:19.145 Server 25606] Client {PID: 25602, Context ID: 7} connected
+[2026-10-26 12:01:19.145 Server 25606] Creating worker thread for client {PID: 25602, Context ID: 7}
+[2026-10-26 12:01:19.145 Server 25606] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:01:19.145 Server 25606] Failed to accept new client - requested compute connections use (20) + connections already in use (120) exceeds the limit of (120)
+[2026-10-26 12:01:19.145 Server 25606] Client process 25602 disconnected
+[2026-10-26 12:01:19.201 Server 25606] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25602, Context ID: 6} exit
+[2026-10-26 12:01:19.201 Server 25606] Client {PID: 25602, Context ID: 6} exiting. Number of active client contexts is 5.
+[2026-10-26 12:01:19.201 Server 25606] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25602, Context ID: 4} exit
+[2026-10-26 12:01:19.201 Server 25606] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25602, Context ID: 5} exit
+[2026-10-26 12:01:19.201 Server 25606] Client {PID: 25602, Context ID: 5} exiting. Number of active client contexts is 4.
+[2026-10-26 12:01:19.201 Server 25606] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25602, Context ID: 3} exit
+[2026-10-26 12:01:19.201 Server 25606] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25602, Context ID: 2} exit
+[2026-10-26 12:01:19.202 Server 25606] Client {PID: 25602, Context ID: 4} exiting. Number of active client contexts is 3.
+[2026-10-26 12:01:19.202 Server 25606] Client {PID: 25602, Context ID: 3} exiting. Number of active client contexts is 2.
+[2026-10-26 12:01:19.202 Server 25606] Client {PID: 25602, Context ID: 2} exiting. Number of active client contexts is 1.
+[2026-10-26 12:01:19.202 Server 25606] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25602, Context ID: 1} exit
+[2026-10-26 12:01:19.202 Server 25606] Client {PID: 25602, Context ID: 1} exiting. Number of active client contexts is 0.
+[2026-10-26 12:01:19.714 Server 25606] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25602, Context ID: 0} exit
+[2026-10-26 12:01:19.714 Server 25606] Client process 25602 disconnected
+[2026-10-26 12:01:20.137 Server 25606] Server has been notified to shutdown
+[2026-10-26 12:01:20.137 Server 25606] Waiting for current clients to finish
+[2026-10-26 12:01:20.137 Server 25606] Exiting
+[2026-10-26 12:03:12.565 Server 25726] Startup
+[2026-10-26 12:03:12.565 Server 25726] Connecting to control daemon on socket: ./control
+[2026-10-26 12:03:12.565 Server 25726] Initializing server process
+[2026-10-26 12:03:12.576 Server 25726] Creating server context on device 0 (NVIDIA GH200 480GB)
+[2026-10-26 12:03:12.683 Server 25726] Created anonymous shared memory region mps.shm.1003.25726
+[2026-10-26 12:03:12.683 Server 25726] CUDA MPS Server for Linux/Unix. Binary version: 13000
+[2026-10-26 12:03:12.683 Server 25726] Display Driver version: 580
+[2026-10-26 12:03:12.683 Server 25726] Active Threads Percentage set to 100.0
+[2026-10-26 12:03:12.683 Server 25726] Server Priority set to 0
+[2026-10-26 12:03:12.683 Server 25726] Server has started
+[2026-10-26 12:03:12.683 Server 25726] Received new client request from PID 25722
+[2026-10-26 12:03:12.683 Server 25726] Priority level of client {25722} is: 0 (NORMAL)
+[2026-10-26 12:03:12.683 Server 25726] Client {PID: 25722, Context ID: 0} connected
+[2026-10-26 12:03:12.683 Server 25726] Creating worker thread for client {PID: 25722, Context ID: 0}
+[2026-10-26 12:03:12.707 Server 25726] Received new client request from PID 25722
+[2026-10-26 12:03:12.707 Server 25726] Priority level of client {25722} is: 0 (NORMAL)
+[2026-10-26 12:03:12.707 Server 25726] Client {PID: 25722, Context ID: 1} connected
+[2026-10-26 12:03:12.707 Server 25726] Creating worker thread for client {PID: 25722, Context ID: 1}
+[2026-10-26 12:03:12.707 Server 25726] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:03:12.707 Server 25726] Status of client {PID: 25722, Context ID: 1} is ACTIVE
+[2026-10-26 12:03:12.707 Client 25722] Static partitioning mode disabled
+[2026-10-26 12:03:12.819 Server 25726] Received new client request from PID 25722
+[2026-10-26 12:03:12.819 Server 25726] Priority level of client {25722} is: 0 (NORMAL)
+[2026-10-26 12:03:12.819 Server 25726] Client {PID: 25722, Context ID: 2} connected
+[2026-10-26 12:03:12.819 Server 25726] Creating worker thread for client {PID: 25722, Context ID: 2}
+[2026-10-26 12:03:12.819 Server 25726] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:03:12.819 Server 25726] Status of client {PID: 25722, Context ID: 2} is ACTIVE
+[2026-10-26 12:03:12.820 Client 25722] Static partitioning mode disabled
+[2026-10-26 12:03:13.010 Server 25726] Received new client request from PID 25722
+[2026-10-26 12:03:13.010 Server 25726] Priority level of client {25722} is: 0 (NORMAL)
+[2026-10-26 12:03:13.010 Server 25726] Client {PID: 25722, Context ID: 3} connected
+[2026-10-26 12:03:13.010 Server 25726] Creating worker thread for client {PID: 25722, Context ID: 3}
+[2026-10-26 12:03:13.010 Server 25726] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:03:13.010 Server 25726] Status of client {PID: 25722, Context ID: 3} is ACTIVE
+[2026-10-26 12:03:13.011 Client 25722] Static partitioning mode disabled
+[2026-10-26 12:03:13.131 Server 25726] Received new client request from PID 25722
+[2026-10-26 12:03:13.131 Server 25726] Priority level of client {25722} is: 0 (NORMAL)
+[2026-10-26 12:03:13.131 Server 25726] Client {PID: 25722, Context ID: 4} connected
+[2026-10-26 12:03:13.131 Server 25726] Creating worker thread for client {PID: 25722, Context ID: 4}
+[2026-10-26 12:03:13.131 Server 25726] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:03:13.131 Server 25726] Status of client {PID: 25722, Context ID: 4} is ACTIVE
+[2026-10-26 12:03:13.132 Client 25722] Static partitioning mode disabled
+[2026-10-26 12:03:13.259 Server 25726] Received new client request from PID 25722
+[2026-10-26 12:03:13.259 Server 25726] Priority level of client {25722} is: 0 (NORMAL)
+[2026-10-26 12:03:13.259 Server 25726] Client {PID: 25722, Context ID: 5} connected
+[2026-10-26 12:03:13.259 Server 25726] Creating worker thread for client {PID: 25722, Context ID: 5}
+[2026-10-26 12:03:13.259 Server 25726] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:03:13.259 Server 25726] Status of client {PID: 25722, Context ID: 5} is ACTIVE
+[2026-10-26 12:03:13.260 Client 25722] Static partitioning mode disabled
+[2026-10-26 12:03:13.395 Server 25726] Received new client request from PID 25722
+[2026-10-26 12:03:13.395 Server 25726] Priority level of client {25722} is: 0 (NORMAL)
+[2026-10-26 12:03:13.395 Server 25726] Client {PID: 25722, Context ID: 6} connected
+[2026-10-26 12:03:13.395 Server 25726] Creating worker thread for client {PID: 25722, Context ID: 6}
+[2026-10-26 12:03:13.395 Server 25726] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:03:13.395 Server 25726] Status of client {PID: 25722, Context ID: 6} is ACTIVE
+[2026-10-26 12:03:13.396 Client 25722] Static partitioning mode disabled
+[2026-10-26 12:03:13.561 Server 25726] Received new client request from PID 25722
+[2026-10-26 12:03:13.561 Server 25726] Priority level of client {25722} is: 0 (NORMAL)
+[2026-10-26 12:03:13.561 Server 25726] Client {PID: 25722, Context ID: 7} connected
+[2026-10-26 12:03:13.561 Server 25726] Creating worker thread for client {PID: 25722, Context ID: 7}
+[2026-10-26 12:03:13.561 Server 25726] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:03:13.561 Server 25726] Status of client {PID: 25722, Context ID: 7} is ACTIVE
+[2026-10-26 12:03:13.562 Client 25722] Static partitioning mode disabled
+[2026-10-26 12:03:46.532 Server 25726] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25722, Context ID: 2} exit
+[2026-10-26 12:03:46.532 Server 25726] Client {PID: 25722, Context ID: 2} exiting. Number of active client contexts is 6.
+[2026-10-26 12:03:46.647 Server 25726] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25722, Context ID: 3} exit
+[2026-10-26 12:03:46.647 Server 25726] Client {PID: 25722, Context ID: 3} exiting. Number of active client contexts is 5.
+[2026-10-26 12:03:46.753 Server 25726] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25722, Context ID: 4} exit
+[2026-10-26 12:03:46.753 Server 25726] Client {PID: 25722, Context ID: 4} exiting. Number of active client contexts is 4.
+[2026-10-26 12:03:46.861 Server 25726] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25722, Context ID: 5} exit
+[2026-10-26 12:03:46.861 Server 25726] Client {PID: 25722, Context ID: 5} exiting. Number of active client contexts is 3.
+[2026-10-26 12:03:46.973 Server 25726] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25722, Context ID: 6} exit
+[2026-10-26 12:03:46.973 Server 25726] Client {PID: 25722, Context ID: 6} exiting. Number of active client contexts is 2.
+[2026-10-26 12:03:47.070 Server 25726] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25722, Context ID: 7} exit
+[2026-10-26 12:03:47.070 Server 25726] Client {PID: 25722, Context ID: 7} exiting. Number of active client contexts is 1.
+[2026-10-26 12:03:47.107 Server 25726] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25722, Context ID: 1} exit
+[2026-10-26 12:03:47.107 Server 25726] Client {PID: 25722, Context ID: 1} exiting. Number of active client contexts is 0.
+[2026-10-26 12:03:47.140 Server 25726] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25722, Context ID: 0} exit
+[2026-10-26 12:03:47.140 Server 25726] Client process 25722 disconnected
+[2026-10-26 12:03:47.191 Server 25726] Server has been notified to shutdown
+[2026-10-26 12:03:47.191 Server 25726] Waiting for current clients to finish
+[2026-10-26 12:03:47.191 Server 25726] Exiting
+[2026-10-26 12:04:05.273 Server 25842] Startup
+[2026-10-26 12:04:05.273 Server 25842] Connecting to control daemon on socket: ./control
+[2026-10-26 12:04:05.273 Server 25842] Initializing server process
+[2026-10-26 12:04:05.284 Server 25842] Creating server context on device 0 (NVIDIA GH200 480GB)
+[2026-10-26 12:04:05.394 Server 25842] Created anonymous shared memory region mps.shm.1003.25842
+[2026-10-26 12:04:05.394 Server 25842] CUDA MPS Server for Linux/Unix. Binary version: 13000
+[2026-10-26 12:04:05.394 Server 25842] Display Driver version: 580
+[2026-10-26 12:04:05.394 Server 25842] Active Threads Percentage set to 100.0
+[2026-10-26 12:04:05.394 Server 25842] Server Priority set to 0
+[2026-10-26 12:04:05.394 Server 25842] Server has started
+[2026-10-26 12:04:05.394 Server 25842] Received new client request from PID 25838
+[2026-10-26 12:04:05.394 Server 25842] Priority level of client {25838} is: 0 (NORMAL)
+[2026-10-26 12:04:05.394 Server 25842] Client {PID: 25838, Context ID: 0} connected
+[2026-10-26 12:04:05.394 Server 25842] Creating worker thread for client {PID: 25838, Context ID: 0}
+[2026-10-26 12:04:05.418 Server 25842] Received new client request from PID 25838
+[2026-10-26 12:04:05.418 Server 25842] Priority level of client {25838} is: 0 (NORMAL)
+[2026-10-26 12:04:05.418 Server 25842] Client {PID: 25838, Context ID: 1} connected
+[2026-10-26 12:04:05.418 Server 25842] Creating worker thread for client {PID: 25838, Context ID: 1}
+[2026-10-26 12:04:05.418 Server 25842] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:04:05.418 Server 25842] Status of client {PID: 25838, Context ID: 1} is ACTIVE
+[2026-10-26 12:04:05.418 Client 25838] Static partitioning mode disabled
+[2026-10-26 12:04:05.556 Server 25842] Received new client request from PID 25838
+[2026-10-26 12:04:05.556 Server 25842] Priority level of client {25838} is: 0 (NORMAL)
+[2026-10-26 12:04:05.556 Server 25842] Client {PID: 25838, Context ID: 2} connected
+[2026-10-26 12:04:05.556 Server 25842] Creating worker thread for client {PID: 25838, Context ID: 2}
+[2026-10-26 12:04:05.556 Server 25842] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:04:05.556 Server 25842] Status of client {PID: 25838, Context ID: 2} is ACTIVE
+[2026-10-26 12:04:05.557 Client 25838] Static partitioning mode disabled
+[2026-10-26 12:04:05.710 Server 25842] Received new client request from PID 25838
+[2026-10-26 12:04:05.710 Server 25842] Priority level of client {25838} is: 0 (NORMAL)
+[2026-10-26 12:04:05.710 Server 25842] Client {PID: 25838, Context ID: 3} connected
+[2026-10-26 12:04:05.710 Server 25842] Creating worker thread for client {PID: 25838, Context ID: 3}
+[2026-10-26 12:04:05.710 Server 25842] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:04:05.710 Server 25842] Status of client {PID: 25838, Context ID: 3} is ACTIVE
+[2026-10-26 12:04:05.711 Client 25838] Static partitioning mode disabled
+[2026-10-26 12:04:05.834 Server 25842] Received new client request from PID 25838
+[2026-10-26 12:04:05.834 Server 25842] Priority level of client {25838} is: 0 (NORMAL)
+[2026-10-26 12:04:05.834 Server 25842] Creating worker thread for client {PID: 25838, Context ID: 4}
+[2026-10-26 12:04:05.834 Server 25842] Client {PID: 25838, Context ID: 4} connected
+[2026-10-26 12:04:05.834 Server 25842] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:04:05.834 Server 25842] Status of client {PID: 25838, Context ID: 4} is ACTIVE
+[2026-10-26 12:04:05.835 Client 25838] Static partitioning mode disabled
+[2026-10-26 12:04:05.963 Server 25842] Received new client request from PID 25838
+[2026-10-26 12:04:05.964 Server 25842] Priority level of client {25838} is: 0 (NORMAL)
+[2026-10-26 12:04:05.964 Server 25842] Client {PID: 25838, Context ID: 5} connected
+[2026-10-26 12:04:05.964 Server 25842] Creating worker thread for client {PID: 25838, Context ID: 5}
+[2026-10-26 12:04:05.964 Server 25842] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:04:05.964 Server 25842] Status of client {PID: 25838, Context ID: 5} is ACTIVE
+[2026-10-26 12:04:05.965 Client 25838] Static partitioning mode disabled
+[2026-10-26 12:04:06.100 Server 25842] Received new client request from PID 25838
+[2026-10-26 12:04:06.100 Server 25842] Priority level of client {25838} is: 0 (NORMAL)
+[2026-10-26 12:04:06.100 Server 25842] Client {PID: 25838, Context ID: 6} connected
+[2026-10-26 12:04:06.100 Server 25842] Creating worker thread for client {PID: 25838, Context ID: 6}
+[2026-10-26 12:04:06.100 Server 25842] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:04:06.100 Server 25842] Status of client {PID: 25838, Context ID: 6} is ACTIVE
+[2026-10-26 12:04:06.101 Client 25838] Static partitioning mode disabled
+[2026-10-26 12:04:06.277 Server 25842] Received new client request from PID 25838
+[2026-10-26 12:04:06.277 Server 25842] Priority level of client {25838} is: 0 (NORMAL)
+[2026-10-26 12:04:06.277 Server 25842] Client {PID: 25838, Context ID: 7} connected
+[2026-10-26 12:04:06.277 Server 25842] Creating worker thread for client {PID: 25838, Context ID: 7}
+[2026-10-26 12:04:06.277 Server 25842] Device NVIDIA GH200 480GB (uuid GPU-551f22d7-53a2-d2bd-5bd9-7a5bc333b4bf) is associated
+[2026-10-26 12:04:06.277 Server 25842] Status of client {PID: 25838, Context ID: 7} is ACTIVE
+[2026-10-26 12:04:06.279 Client 25838] Static partitioning mode disabled
+[2026-10-26 12:09:21.692 Server 25842] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25838, Context ID: 7} exit
+[2026-10-26 12:09:21.692 Server 25842] Client {PID: 25838, Context ID: 7} exiting. Number of active client contexts is 6.
+[2026-10-26 12:09:21.692 Server 25842] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25838, Context ID: 2} exit
+[2026-10-26 12:09:21.692 Server 25842] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25838, Context ID: 3} exit
+[2026-10-26 12:09:21.692 Server 25842] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25838, Context ID: 5} exit
+[2026-10-26 12:09:21.692 Server 25842] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25838, Context ID: 6} exit
+[2026-10-26 12:09:21.692 Server 25842] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25838, Context ID: 4} exit
+[2026-10-26 12:09:21.692 Server 25842] Client {PID: 25838, Context ID: 5} exiting. Number of active client contexts is 5.
+[2026-10-26 12:09:21.692 Server 25842] Client {PID: 25838, Context ID: 2} exiting. Number of active client contexts is 4.
+[2026-10-26 12:09:21.692 Server 25842] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25838, Context ID: 1} exit
+[2026-10-26 12:09:21.692 Server 25842] Client {PID: 25838, Context ID: 6} exiting. Number of active client contexts is 3.
+[2026-10-26 12:09:21.692 Server 25842] Client {PID: 25838, Context ID: 4} exiting. Number of active client contexts is 2.
+[2026-10-26 12:09:21.692 Server 25842] Client {PID: 25838, Context ID: 3} exiting. Number of active client contexts is 1.
+[2026-10-26 12:09:21.692 Server 25842] Client {PID: 25838, Context ID: 1} exiting. Number of active client contexts is 0.
+[2026-10-26 12:09:21.903 Server 25842] Server failed to receive command: the remote procedural call between the MPS server and the MPS client failed, assuming client {PID: 25838, Context ID: 0} exit
+[2026-10-26 12:09:21.903 Server 25842] Client process 25838 disconnected
+[2026-10-26 12:09:22.146 Server 25842] Server has been notified to shutdown
+[2026-10-26 12:09:22.146 Server 25842] Waiting for current clients to finish
+[2026-10-26 12:09:22.146 Server 25842] Exiting

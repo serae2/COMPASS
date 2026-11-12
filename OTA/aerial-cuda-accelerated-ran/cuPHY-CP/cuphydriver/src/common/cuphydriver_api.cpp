@@ -577,16 +577,28 @@ void format_indexed_task_name(char (&buf)[N], std::string_view prefix, int idx)
     UlTaskRegistry& b, PhyDriverCtx* const pdctx, slot_command_api::slot_command* const sc,
     const uint64_t t0_slot, const int num_cells, const UlAggrPtrs& aggr)
 {
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    const uint64_t ul_d = pdctx->getCompassUlDelayNs();
+    /////////////////////////////////////////////////////////////////
+    
     if (aggr.pucch || aggr.pusch)
     {
-        if (!b.addTask(t_ns(t0_slot - UL_TASK1_PUCCH_LAUNCH_OFFSET_FROM_T0_NS),
+
+        /////////////////////////////////////////////////////////////////
+        //[COMPASS]
+        //if (!b.addTask(t_ns(t0_slot - UL_TASK1_PUCCH_LAUNCH_OFFSET_FROM_T0_NS),
+        //            "TaskUL1AggrPucchPusch", task_work_function_ul_aggr_1_pucch_pusch, 0, num_cells, 0))
+        if (!b.addTask(t_ns(t0_slot - UL_TASK1_PUCCH_LAUNCH_OFFSET_FROM_T0_NS + ul_d),
                     "TaskUL1AggrPucchPusch", task_work_function_ul_aggr_1_pucch_pusch, 0, num_cells, 0))
+        /////////////////////////////////////////////////////////////////
         {
             return false;
         }
     }
     if (pdctx->cpuCommEnabled())
     {
+
         if (!b.addTask(t_ns(t0_slot + UL_TASK2_OFFSET_FROM_T0_NS),
                     "TaskUL2Aggr", task_work_function_ul_aggr_2, 0, num_cells, 0))
         {
@@ -595,8 +607,12 @@ void format_indexed_task_name(char (&buf)[N], std::string_view prefix, int idx)
     }
     if (aggr.pusch)
     {
-        // Early UCI
-        const t_ns early_uci_ts = t_ns(t0_slot + UL_TASK3_EARLY_UCI_IND_TASK_LAUNCH_OFFSET_FROM_T0_NS);
+        /////////////////////////////////////////////////////////////////
+        //[COMPASS]
+        //// Early UCI
+        // const t_ns early_uci_ts = t_ns(t0_slot + UL_TASK3_EARLY_UCI_IND_TASK_LAUNCH_OFFSET_FROM_T0_NS);
+        const t_ns early_uci_ts = t_ns(t0_slot + UL_TASK3_EARLY_UCI_IND_TASK_LAUNCH_OFFSET_FROM_T0_NS + ul_d);
+        /////////////////////////////////////////////////////////////////
 
         if (!b.addTask(early_uci_ts, "TaskUL3AggrEarlyUciInd", task_work_function_ul_aggr_3_early_uci_ind,
                     0, num_cells, 0))
@@ -640,9 +656,18 @@ void format_indexed_task_name(char (&buf)[N], std::string_view prefix, int idx)
 
 /// Emit UL3 wait/callback tasks (do-while over cell groups).
 [[nodiscard]] bool emit_ul_aggr3(
-    UlTaskRegistry& b, SlotMapUl* const slot_map_ul, const uint64_t t0_slot, const int num_cells)
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    // UlTaskRegistry& b, SlotMapUl* const slot_map_ul, const uint64_t t0_slot, const int num_cells)
+    UlTaskRegistry& b, SlotMapUl* const slot_map_ul, const uint64_t t0_slot, const int num_cells, const uint64_t ul_d)
+    /////////////////////////////////////////////////////////////////
 {
-    const t_ns ul3_ts = t_ns(t0_slot + UL_TASK3_AGGR3_OFFSET_FROM_T0_NS);
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    // const t_ns ul3_ts = t_ns(t0_slot + UL_TASK3_AGGR3_OFFSET_FROM_T0_NS);
+    const t_ns ul3_ts = t_ns(t0_slot + UL_TASK3_AGGR3_OFFSET_FROM_T0_NS + ul_d);
+    /////////////////////////////////////////////////////////////////
+    
     int first_cell = 0;
     do
     {
@@ -656,6 +681,7 @@ void format_indexed_task_name(char (&buf)[N], std::string_view prefix, int idx)
 }
 
 /// Emit UL3-SRS wait task (FX RU: dedicated AGGR3 awaiting SRS completion).
+
 [[nodiscard]] bool emit_ul_aggr3_srs(
     UlTaskRegistry& b, PhyDriverCtx* const pdctx, SlotMapUl* const slot_map_ul,
     const uint64_t t0_slot, const int num_cells)
@@ -754,7 +780,11 @@ void format_indexed_task_name(char (&buf)[N], std::string_view prefix, int idx)
         {
             return 1;
         }
-        if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells))
+        /////////////////////////////////////////////////////////////////
+        //[COMPASS]
+        //if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells))
+        if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells, pdctx->getCompassUlDelayNs()))
+        /////////////////////////////////////////////////////////////////
         {
             return 1;
         }
@@ -774,7 +804,11 @@ void format_indexed_task_name(char (&buf)[N], std::string_view prefix, int idx)
         {
             return 1;
         }
-        if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells))
+        /////////////////////////////////////////////////////////////////
+        //[COMPASS]
+        //if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells))
+        if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells, pdctx->getCompassUlDelayNs()))
+        /////////////////////////////////////////////////////////////////
         {
             return 1;
         }
@@ -1152,7 +1186,12 @@ void set_dl_wait_counts(
     const t_ns map_dl_start = Time::nowNs();
     PUSH_RANGE_PHYDRV("SLOT_DL", 5);
     const int  num_cells  = slot_map_dl->getNumCells();
-    const t_ns dl_base_ts = sc->tick_original;
+    
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    //const t_ns dl_base_ts = sc->tick_original;
+    const t_ns dl_base_ts = sc->tick_original + t_ns(pdctx->getCompassDlDelayNs());
+    /////////////////////////////////////////////////////////////////
 
     const DlLayout lay{.num_cells        = num_cells,
                        .num_dlc_tasks    = num_dlc_tasks,
@@ -1657,9 +1696,20 @@ namespace {
                         NVLOGE_FMT(TAG, AERIAL_CUPHYDRV_API_EVENT, "SFN {}.{} SlotMap UL error", sc->cell_groups.slot.slot_3gpp.sfn_, sc->cell_groups.slot.slot_3gpp.slot_);
                         goto cleanup_err;
                     }
-                    else
+                    else{
                         NVLOGI_FMT(TAG, "SFN {}.{} Map {} direction UL at {}", static_cast<unsigned>(sc->cell_groups.slot.slot_3gpp.sfn_), static_cast<unsigned>(sc->cell_groups.slot.slot_3gpp.slot_), slot_map_ul->getId(), Time::nowNs().count());
-
+                        
+                        /////////////////////////////////////////////////////////////////
+                        //[COMPASS]
+                        if (pdctx->getCompassTrace()) {
+                            NVLOGE_FMT(TAG, AERIAL_CUPHYDRV_API_EVENT,
+                                "[ULTRACE][MAP_ACQUIRE] target={}.{} map={} early={} slot_advance={} now_ns={} target_t0_ns={}",
+                                sc->cell_groups.slot.slot_3gpp.sfn_, sc->cell_groups.slot.slot_3gpp.slot_,
+                                slot_map_ul->getId(), ul_from_early ? 1 : 0, pdctx->get_slot_advance(),
+                                Time::nowNs().count(), t0_slot);
+                        }
+                        /////////////////////////////////////////////////////////////////
+                    }
                     if (!ul_from_early) {
                         auto dyn_beam_id_offset = pdctx->getFhProxy()->getDynamicBeamIdOffsetOfPrevSlot();
                         slot_map_ul->setDynBeamIdOffset(dyn_beam_id_offset);

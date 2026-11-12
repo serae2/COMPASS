@@ -37,7 +37,7 @@ cuphydriver_config:
   pdump_client_thread: -1
   use_green_contexts: 0
   use_batched_memcpy: 0 # Experimental feature; requires >= CUDA 12.8
-  mps_sm_pusch: 120 #now 100 ##100 # 120 # change v7 100
+  mps_sm_pusch: 40 #120 #now 100 ##100 # 120 # change v7 100
   mps_sm_pucch: 20 #now 20 ##20 # change v7 2
   mps_sm_prach: 20 #now 20 ##20 # change v7 2
   mps_sm_ul_order: 40 #now 20 ##40 ##20 # 40 # change v7 20
@@ -147,6 +147,10 @@ cuphydriver_config:
   srs_aggr_per_ctx: 2 # change v7 3
   ul_input_buffer_per_cell: 10 # for ul heavy, 20
   ul_input_buffer_per_cell_srs: 4 # change v7 6
+  #[COMPASS]
+  compass_dl_delay_ns: 0
+  compass_ul_delay_ns: 0 #1500000
+  compass_trace: 0
   max_harq_pools: 384 #100 #MIG##########384
   # change v7 delete unused configs: max_harq_tx_count_bundled, max_harq_tx_count_non_bundled
   #                                  ok_testbench_config (~) and max_ru_unhealthy_ul_slots
@@ -231,10 +235,10 @@ cuphydriver_config:
       dl_iq_data_fmt: {comp_meth: 1, bit_width: 9}
       ul_iq_data_fmt: {comp_meth: 1, bit_width: 9}
       section_3_time_offset: 484
-      fs_offset_dl: 8 # change v7 7
+      fs_offset_dl: 7 #8 # change v7 7
       exponent_dl: 4
       ref_dl: 0
-      fs_offset_ul: 8 # change v7 -5
+      fs_offset_ul: -5 #8 # change v7 -5 ## RSSI `-10~-40나와야
       exponent_ul: 4
       max_amp_ul: 65504
       mu: 1

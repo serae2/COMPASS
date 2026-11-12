@@ -1,0 +1,2796 @@
+cells: 2
+slots_per_pattern: 10
+PUSCH_PRIO: 3
+PUSCH2_PRIO: 3
+ULBFW_PRIO: 3
+PUCCH_PRIO: 2
+PUCCH2_PRIO: 2
+PRACH_PRIO: 2
+UL_ORDER_PRIO: 0
+UL_SRS_ORDER_PRIO: 0
+SRS_PRIO: 3
+PDSCH_PRIO: 1
+DLBFW_PRIO: 2
+PDCCH_PRIO: 1
+CSIRS_PRIO: 1
+SSB_PRIO: 1
+GPU_CMN_PRIO: 0
+MAC_PRIO: 0
+MAC2_PRIO: 0
+slots:
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  PRACH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4544_PRACH_gNB_CUPHY_s0p3.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  PUSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4548_PUSCH_gNB_CUPHY_s0p5.h5
+  PUCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_ULMIX_4566_PUCCH_F1_gNB_CUPHY_s0p18.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- PDSCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9905_PDSCH_gNB_CUPHY_s0p5.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9906_PDSCH_gNB_CUPHY_s0p5.h5
+  PDCCH:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9696_PDCCH_gNB_CUPHY_s0p1.h5
+  CSIRS:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_10047_CSIRS_gNB_CUPHY_s0p2.h5
+  SSB:
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+  - /opt/nvidia/cuBB/testVectors/TVnr_DLMIX_9481_SSB_gNB_CUPHY_s0p1.h5
+- {}
+- {}
+- {}
+parameters:
+  PDSCH:
+    'Max #TB per slot': 12
+    'Max #CB per slot': 252
+    'Max #TB per slot per cell': 6
+    'Max #CB per slot per cell': 126
+    'Max #CB per slot per cell per TB': 21
+    'Max #TX per cell': 4
+    'Max #PRB per cell': 273
+  PUSCH:
+    'Max #TB per slot': 12
+    'Max #CB per slot': 108
+    'Max #TB per slot per cell': 6
+    'Max #CB per slot per cell': 54
+    'Max #CB per slot per cell per TB': 9
+    'Max #RX per cell': 4
+    'Max #PRB per cell': 273
+    PUSCH subslot proc flag: 0
+    PUSCH2 subslot proc flag: 0
+start_delay:
+  DL_ANCHOR: PDSCH
+  UL_ANCHOR: PUSCH
+  PUSCH1: 796
+  PUSCH2: 0
+  PUCCH1: 0
+  PUCCH2: 0
+  PRACH: 694
+  PDSCH: 120
+  PDCCH: 0
+  PDCCH_CSIRS: 0
+  PDSCH_DLBFW: 0
+  SSB: 0
+  MAC: 0
+  MAC2: 0
+cumac_options:
+  modules_called:
+  - 1
+  - 1
+  - 1
+  - 1
+  cumac_light_weight_flag:
+  - 1
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  - 2
+  perc_sm_num_thrd_blk:
+  - 6.0
+  - 2.0
+  - 2.0
+  - 2.0
+  - 2.0
+  - 2.0
+  - 2.0
+  - 2.0
+  - 2.0
+  - 2.0
+  half_precision: 0
+  sch_alg: 1
+  hetero_ue_sel_cells: 0
+  airan:
+    infer: 0
+    model_path: /opt/nvidia/cuBB/testVectors/mlp_4x512_relu.onnx
+    input_name: obs
+    output_name: logits
+    obs_dim: 512
+    action_dim: 32
+    batch_size: 20
+    max_batch_size: 24
+    use_cuda_graph: 1
+    builder_opt_level: 5
