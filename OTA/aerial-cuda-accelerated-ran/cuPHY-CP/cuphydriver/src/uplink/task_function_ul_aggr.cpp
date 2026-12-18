@@ -2293,8 +2293,11 @@ error_next:
     return -1;
 }
 
-
-int task_work_function_ul_aggr_3(Worker* worker, void* param, int first_cell, int num_cells,int num_ul_tasks)
+/////////////////////////////////////////////////////////////////
+//[COMPASS] compass_mode: 0 = all channels (legacy), 1 = skip PRACH, 2 = PRACH indication only
+//int task_work_function_ul_aggr_3(Worker* worker, void* param, int first_cell, int num_cells,int num_ul_tasks)
+static int task_work_function_ul_aggr_3_impl(Worker* worker, void* param, int first_cell, int num_cells, int num_ul_tasks, int compass_mode)
+/////////////////////////////////////////////////////////////////
 {
     auto ctx = makeInstrumentationContextUL(param, worker);
     TaskInstrumentation ti(ctx, "UL Task UL AGGR 3", 34);
@@ -2320,6 +2323,11 @@ int task_work_function_ul_aggr_3(Worker* worker, void* param, int first_cell, in
     ulbfw = slot_map->aggr_ulbfw;
     srs = slot_map->aggr_srs;
     bool isSrsOnly = ((srs != nullptr) && (pusch==nullptr) && (pucch==nullptr) && (prach==nullptr));
+
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS] narrow this task to its channel set; nullptr waiters finish immediately
+    if (compass_mode == 1) { prach = nullptr; }
+    /////////////////////////////////////////////////////////////////
 
     std::vector<ULInputBuffer*>& ulbuf_st3_v = slot_map->aggr_ulbuf_st3;
     ULInputBuffer * ulbuf_st1 = nullptr;
@@ -2453,10 +2461,16 @@ int task_work_function_ul_aggr_3(Worker* worker, void* param, int first_cell, in
         order_wait_thresh_t = t_ns(6*NS_X_MS);
     }
     
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    if (compass_mode == 1) { slot_map->addChannelEndTask(); }
+    /////////////////////////////////////////////////////////////////
+
     if(!en_orderKernel_tb)
     {
         /*The channel end waits are now needed to ensure cuda event recording for channel run completion is called before cuEventSynchronize*/
         ti.add("Wait Channel End Task");
+
         if(slot_map->waitChannelEndTask(num_ul_tasks_to_wait) < 0) {
             NVLOGE_FMT(TAG, AERIAL_CUPHYDRV_API_EVENT, "waitChannelEndTask returned error for Slot Map {} num_ul_tasks={} num_ulc_tasks={} num_ul_tasks_to_wait={}",slot_map->getId(),num_ul_tasks,num_ulc_tasks,num_ul_tasks_to_wait);
             ret_task=-1;
@@ -2839,6 +2853,10 @@ Example output log (last entry for 100K slots):
     cleanup:
 
     slot_map->addSlotEndTask();
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    if (compass_mode == 1) { slot_map->addSlotEndTask(); }
+    /////////////////////////////////////////////////////////////////
     if(cell_error_count>0)
     {
         if(pdctx->getUlCb(ul_cb))
@@ -2877,6 +2895,59 @@ Example output log (last entry for 100K slots):
 
     return 0;
 }
+
+/////////////////////////////////////////////////////////////////
+//[COMPASS] entry points with the original Task signature
+int task_work_function_ul_aggr_3(Worker* worker, void* param, int first_cell, int num_cells, int num_ul_tasks)
+{
+    return task_work_function_ul_aggr_3_impl(worker, param, first_cell, num_cells, num_ul_tasks, 0);
+}
+int task_work_function_ul_aggr_3_no_prach(Worker* worker, void* param, int first_cell, int num_cells, int num_ul_tasks)
+{
+    return task_work_function_ul_aggr_3_impl(worker, param, first_cell, num_cells, num_ul_tasks, 1);
+}
+//[COMPASS] PRACH indication on the baseline clock, independent of the delayed main AGGR3.
+int task_work_function_ul_aggr_3_prach_only(Worker* worker, void* param, int first_cell, int num_cells, int num_ul_tasks)
+{
+    auto ctx = makeInstrumentationContextUL(param, worker);
+    TaskInstrumentation ti(ctx, "UL Task UL AGGR 3 PRACH", 34);
+    SlotMapUl*    slot_map = static_cast<SlotMapUl*>(param);
+    PhyPrachAggr* prach    = slot_map->aggr_prach;
+    if (prach == nullptr) { return 0; }
+    //NVLOGE_FMT(TAG, AERIAL_CUPHYDRV_API_EVENT, "[COMPASS] prach_only map={} enter", slot_map->getId());
+    PhyWaiter prach_waiter(prach);
+    const t_ns deadline = Time::nowNs() + t_ns(GENERIC_WAIT_THRESHOLD_NS);
+    while (Time::nowNs() < deadline)
+    {
+        switch (prach_waiter.checkAction()) {
+            case WAIT_ACTION_STARTED:
+                ti.add("Started PRACH");
+                break;
+            case WAIT_ACTION_COMPLETED:
+                slot_map->timings.end_t_ul_prach_compl[0] = Time::nowNs();
+                ti.add("Validate PRACH");
+                prach->validate();
+                ti.add("Callback PRACH");
+                slot_map->timings.start_t_ul_prach_cb[0] = Time::nowNs();
+                prach->callback();
+                slot_map->timings.end_t_ul_prach_cb[0] = Time::nowNs();
+                ti.add("Done PRACH");
+                //slot_map->addChannelEndTask();       //[COMPASS]
+                //slot_map->addSlotEndTask();          //[COMPASS] count toward waitSlotEndTask
+                //NVLOGE_FMT(TAG, AERIAL_CUPHYDRV_API_EVENT, "[COMPASS] prach_only map={} exit path=1", slot_map->getId());
+                return 0;
+            default:
+                break;
+        }
+        if (!prach_waiter.stillWaiting()) { return 0; }
+        std::this_thread::sleep_for(std::chrono::microseconds(5));
+    }
+    NVLOGE_FMT(TAG, AERIAL_CUPHYDRV_API_EVENT, "PRACH-only AGGR3 timeout Map {}", slot_map->getId());
+    //slot_map->addChannelEndTask();
+    //slot_map->addSlotEndTask();
+    return 0;
+}
+/////////////////////////////////////////////////////////////////
 
 int task_work_function_ul_aggr_3_srs(Worker* worker, void* param, int first_cell, int num_cells,int num_ul_tasks)
 {

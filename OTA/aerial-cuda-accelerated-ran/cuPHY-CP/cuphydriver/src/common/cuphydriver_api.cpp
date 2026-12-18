@@ -659,24 +659,44 @@ void format_indexed_task_name(char (&buf)[N], std::string_view prefix, int idx)
     /////////////////////////////////////////////////////////////////
     //[COMPASS]
     // UlTaskRegistry& b, SlotMapUl* const slot_map_ul, const uint64_t t0_slot, const int num_cells)
-    UlTaskRegistry& b, SlotMapUl* const slot_map_ul, const uint64_t t0_slot, const int num_cells, const uint64_t ul_d)
+    UlTaskRegistry& b, SlotMapUl* const slot_map_ul, const uint64_t t0_slot, const int num_cells, const uint64_t ul_d, const bool has_prach)
     /////////////////////////////////////////////////////////////////
 {
     /////////////////////////////////////////////////////////////////
     //[COMPASS]
     // const t_ns ul3_ts = t_ns(t0_slot + UL_TASK3_AGGR3_OFFSET_FROM_T0_NS);
     const t_ns ul3_ts = t_ns(t0_slot + UL_TASK3_AGGR3_OFFSET_FROM_T0_NS + ul_d);
+
+    const bool split   = has_prach && (ul_d > 0);
+    auto       main_fn = split ? task_work_function_ul_aggr_3_no_prach : task_work_function_ul_aggr_3;
     /////////////////////////////////////////////////////////////////
     
     int first_cell = 0;
     do
     {
-        if (!b.addTask(ul3_ts, "TaskUL3Aggr", task_work_function_ul_aggr_3, first_cell, num_cells, 0))
+        /////////////////////////////////////////////////////////////////
+        //[COMPASS]
+        //if (!b.addTask(ul3_ts, "TaskUL3Aggr", task_work_function_ul_aggr_3, first_cell, num_cells, 0))
+        if (!b.addTask(ul3_ts, "TaskUL3Aggr", main_fn, first_cell, num_cells, 0))
+        /////////////////////////////////////////////////////////////////
         {
             return false;
         }
         first_cell += num_cells;
     } while (first_cell < slot_map_ul->getNumCells() && b.task_index < TASK_MAX_PER_SLOT);
+
+    /////////////////////////////////////////////////////////////////
+    //[COMPASS]
+    if (split)
+    {
+        const t_ns prach3_ts = t_ns(t0_slot + UL_TASK3_AGGR3_OFFSET_FROM_T0_NS);   // no delay
+        if (!b.addTask(prach3_ts, "TaskUL3AggrPrach", task_work_function_ul_aggr_3_prach_only, 0, num_cells, 0))
+        {
+            return false;
+        }
+    }
+    /////////////////////////////////////////////////////////////////
+
     return true;
 }
 
@@ -783,7 +803,7 @@ void format_indexed_task_name(char (&buf)[N], std::string_view prefix, int idx)
         /////////////////////////////////////////////////////////////////
         //[COMPASS]
         //if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells))
-        if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells, pdctx->getCompassUlDelayNs()))
+        if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells, pdctx->getCompassUlDelayNs(), aggr.prach != nullptr))
         /////////////////////////////////////////////////////////////////
         {
             return 1;
@@ -807,7 +827,7 @@ void format_indexed_task_name(char (&buf)[N], std::string_view prefix, int idx)
         /////////////////////////////////////////////////////////////////
         //[COMPASS]
         //if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells))
-        if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells, pdctx->getCompassUlDelayNs()))
+        if (!emit_ul_aggr3(b, slot_map_ul, t0_slot, num_cells, pdctx->getCompassUlDelayNs(), aggr.prach != nullptr))
         /////////////////////////////////////////////////////////////////
         {
             return 1;
@@ -1187,9 +1207,10 @@ void set_dl_wait_counts(
     PUSH_RANGE_PHYDRV("SLOT_DL", 5);
     const int  num_cells  = slot_map_dl->getNumCells();
     
+    
     /////////////////////////////////////////////////////////////////
     //[COMPASS]
-    //const t_ns dl_base_ts = sc->tick_original;
+    // const t_ns dl_base_ts = sc->tick_original;
     const t_ns dl_base_ts = sc->tick_original + t_ns(pdctx->getCompassDlDelayNs());
     /////////////////////////////////////////////////////////////////
 
@@ -1211,7 +1232,10 @@ void set_dl_wait_counts(
     // Emission order is preserved exactly (dispatch time = ts + task_index).
     if (!aggr.dlbfwOnly())
     {
-        if (!emit_dl_channel_tasks(b, dl_base_ts, lay, skip_mask, aggr))
+        /////////////////////////////////////////////////////////////////
+        //[COMPASS]
+        if (!emit_dl_channel_tasks(b, dl_base_ts, lay, skip_mask, aggr)) // compute
+        //if (!emit_dl_channel_tasks(b, dl_compute_ts, lay, skip_mask, aggr))
         {
             return 1;
         }
@@ -1220,13 +1244,16 @@ void set_dl_wait_counts(
             return 1;
         }
         if (!emit_dl_uplane_and_cplane(b, dl_base_ts, lay, skip_mask))
+        //if (!emit_dl_uplane_and_cplane(b, dl_tx_ts, lay, skip_mask))
         {
             return 1;
         }
         if (!emit_dl_compress_and_doorbell(b, dl_base_ts, lay, aggr))
+        //if (!emit_dl_compress_and_doorbell(b, dl_compute_ts, lay, aggr))
         {
             return 1;
         }
+        /////////////////////////////////////////////////////////////////
     }
     else
     {

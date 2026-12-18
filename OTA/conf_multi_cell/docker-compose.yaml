@@ -9,6 +9,8 @@ services:
           devices:
             - driver: nvidia
               count: all
+              #device_ids:
+              #  - MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
               capabilities:
                 - gpu
     network_mode: host
@@ -35,6 +37,8 @@ services:
       - cuBB_SDK=/opt/nvidia/cuBB
       - AERIAL_LOG_PATH=/var/log/aerial
       - AERIAL_DL_DELAY_US=0
+        #- NVIDIA_VISIBLE_DEVICES=MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
+      - NVIDIA_DRIVER_CAPABILITIES=compute,utility
     command: bash -c "sudo rm -rf /tmp/phy.log && /opt/nvidia/cuBB/run_l1.sh P5G_BNTL_GH"
     #command: bash -c "sudo rm -rf /tmp/phy.log && /opt/nvidia/cuBB/run_l1.sh"  #Default is P5G_WNC_GH
     #command: bash -c "sudo rm -rf /tmp/phy.log && /opt/nvidia/cuBB/run_l1.sh P5G_FXN_GH"  #For FXN
@@ -57,6 +61,8 @@ services:
     ipc: "container:nv-cubb"
     environment:
       USE_ADDITIONAL_OPTIONS: --log_config.global_log_options level,nocolor,utc_time #time
+        #NVIDIA_VISIBLE_DEVICES: MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
       #NVIDIA_VISIBLE_DEVICES: MIG-312a3b76-e658-54ab-bde2-f4b7a8034485 #MIG##########################
       #NVIDIA_DRIVER_CAPABILITIES: compute,utility #MIG##########################
     deploy:
@@ -65,8 +71,10 @@ services:
           devices:
             - driver: nvidia
               #device_ids:
+              #  - MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
+              #device_ids:
               #  - MIG-312a3b76-e658-54ab-bde2-f4b7a8034485 #MIG##########################
-              #count: all
+              count: all
               capabilities:
                 - gpu
     network_mode: host
@@ -97,6 +105,8 @@ services:
     ipc: "container:nv-cubb"
     environment:
       USE_ADDITIONAL_OPTIONS: --log_config.global_log_options level,nocolor,utc_time #time
+        #NVIDIA_VISIBLE_DEVICES: MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
       #NVIDIA_VISIBLE_DEVICES: MIG-312a3b76-e658-54ab-bde2-f4b7a8034485 #MIG##########################
       #NVIDIA_DRIVER_CAPABILITIES: compute,utility #MIG##########################
     deploy:
@@ -104,6 +114,8 @@ services:
         reservations:
           devices:
             - driver: nvidia
+              #device_ids:
+              #  - MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
               #device_ids:
               #  - MIG-312a3b76-e658-54ab-bde2-f4b7a8034485 #MIG##########################
               #count: all

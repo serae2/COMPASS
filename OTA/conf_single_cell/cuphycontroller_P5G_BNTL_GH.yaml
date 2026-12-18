@@ -141,16 +141,16 @@ cuphydriver_config:
   ue_mode: 0
   mCh_segment_proc_enable: 0
   enable_csip2_v3: 0 # change v7 add new config
-  pusch_aggr_per_ctx: 3 # for ul heavy, 12
-  prach_aggr_per_ctx: 2 # for ul heavy 4
-  pucch_aggr_per_ctx: 4
+  pusch_aggr_per_ctx: 12 #3 # for ul heavy, 12 [COMPASS]
+  prach_aggr_per_ctx: 4 #2 # for ul heavy 4 [COMPASS]
+  pucch_aggr_per_ctx: 12 #4[COMPASS]
   srs_aggr_per_ctx: 2 # change v7 3
   ul_input_buffer_per_cell: 10 # for ul heavy, 20
   ul_input_buffer_per_cell_srs: 4 # change v7 6
   #[COMPASS]
-  compass_dl_delay_ns: 0
-  compass_ul_delay_ns: 0 #1500000
-  compass_trace: 0
+  compass_dl_delay_ns: 0 #500000
+  compass_ul_delay_ns: 0 #500000
+  compass_trace: 1
   max_harq_pools: 384 #100 #MIG##########384
   # change v7 delete unused configs: max_harq_tx_count_bundled, max_harq_tx_count_non_bundled
   #                                  ok_testbench_config (~) and max_ru_unhealthy_ul_slots

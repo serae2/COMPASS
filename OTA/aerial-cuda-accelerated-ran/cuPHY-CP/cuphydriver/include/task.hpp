@@ -86,6 +86,11 @@ int task_work_function_ul_aggr_3(Worker* worker, void*, int, int,int);
 int task_work_function_ul_aggr_3_srs(Worker* worker, void*, int, int,int);
 /** @brief UL aggregated stage 3 UL BFW processing task. */
 int task_work_function_ul_aggr_3_ulbfw(Worker* worker, void*, int, int,int);
+/////////////////////////////////////////////////////////////////
+//[COMPASS]
+int task_work_function_ul_aggr_3_no_prach(Worker* worker, void* param, int first_cell, int num_cells, int num_ul_tasks);
+int task_work_function_ul_aggr_3_prach_only(Worker* worker, void* param, int first_cell, int num_cells, int num_ul_tasks);
+/////////////////////////////////////////////////////////////////
 /** @brief DL aggregated BFW (beamforming weights) task function. */
 int task_work_function_dl_aggr_bfw(Worker* worker, void* param, int first_cell, int num_cells, int num_dl_tasks);
 /** @brief DL aggregated stage 1 PDSCH processing task. */

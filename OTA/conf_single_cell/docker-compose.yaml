@@ -8,9 +8,9 @@ services:
         reservations:
           devices:
             - driver: nvidia
-              #count: all
-              device_ids:
-                - MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
+              count: all
+              #device_ids:
+              #  - MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
               capabilities:
                 - gpu
     network_mode: host
@@ -35,7 +35,7 @@ services:
       - cuBB_SDK=/opt/nvidia/cuBB
       - AERIAL_LOG_PATH=/var/log/aerial
       - AERIAL_DL_DELAY_US=0
-      - NVIDIA_VISIBLE_DEVICES=MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
+      #- NVIDIA_VISIBLE_DEVICES=MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
       - NVIDIA_DRIVER_CAPABILITIES=compute,utility
     command: bash -c "sudo rm -rf /tmp/phy.log && /opt/nvidia/cuBB/run_l1.sh P5G_BNTL_GH"
     #command: bash -c "sudo rm -rf /tmp/phy.log && /opt/nvidia/cuBB/run_l1.sh"  #Default is P5G_WNC_GH
@@ -59,17 +59,17 @@ services:
     ipc: "container:nv-cubb"
     environment:
       USE_ADDITIONAL_OPTIONS: --log_config.global_log_options level,nocolor,utc_time
-      NVIDIA_VISIBLE_DEVICES: MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
+      #NVIDIA_VISIBLE_DEVICES: MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
       NVIDIA_DRIVER_CAPABILITIES: compute,utility
-      #ULTRACE: "1" #[COMPASS]
-      #FORMAT2_enable: "1" #[COMPASS]
+      ULTRACE: "1" #[COMPASS]
+      FORMAT2_enable: "1" #[COMPASS]
     deploy:
       resources:
         reservations:
           devices:
             - driver: nvidia
-              device_ids:
-                - MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
+              #device_ids:
+              #  - MIG-cc61dde3-c1d2-5c4d-af76-dda9c4e8977c
               capabilities:
                 - gpu
     network_mode: host

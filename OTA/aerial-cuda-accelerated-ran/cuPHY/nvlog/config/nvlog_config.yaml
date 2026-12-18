@@ -150,7 +150,7 @@ nvlog:
     - 247: "DRV.WAVGCFO_POOL"
       #shm_level: 5
     - 248: "DRV.PERF_METRICS"
-      shm_level: 5
+      shm_level: 2 #5 [COMPASS]
 
     - 300: "L2A"        # cuphyl2adapter
     - 301: "L2A.MAC"

@@ -37,11 +37,11 @@ cuphydriver_config:
   pdump_client_thread: -1
   use_green_contexts: 0
   use_batched_memcpy: 0 # Experimental feature; requires >= CUDA 12.8
-  mps_sm_pusch: 100 #now 100 ##100 # 120 # change v7 100
-  mps_sm_pucch: 2 #now 20 ##20 # change v7 2
-  mps_sm_prach: 2 #now 20 ##20 # change v7 2
-  mps_sm_ul_order: 20 #now 20 ##40 ##20 # 40 # change v7 20
-  mps_sm_pdsch: 102 #now 40 #5 ##40 ##40 #40 # change v7 102
+  mps_sm_pusch: 40 #100 #now 100 ##100 # 120 # change v7 100
+  mps_sm_pucch: 20 #2 #now 20 ##20 # change v7 2
+  mps_sm_prach: 20 #2 #now 20 ##20 # change v7 2
+  mps_sm_ul_order: 40 #20 #now 20 ##40 ##20 # 40 # change v7 20
+  mps_sm_pdsch: 40 #102 #now 40 #5 ##40 ##40 #40 # change v7 102
   mps_sm_pdcch: 10 #now 10
   mps_sm_pbch: 2 #now 2
   mps_sm_gpu_comms: 16 #now 16
@@ -231,10 +231,10 @@ cuphydriver_config:
       dl_iq_data_fmt: {comp_meth: 1, bit_width: 9}
       ul_iq_data_fmt: {comp_meth: 1, bit_width: 9}
       section_3_time_offset: 484
-      fs_offset_dl: 8 # change v7 7
+      fs_offset_dl: 7 # change v7 7
       exponent_dl: 4
       ref_dl: 0
-      fs_offset_ul: 8 # change v7 -5
+      fs_offset_ul: -5 # change v7 -5
       exponent_ul: 4
       max_amp_ul: 65504
       mu: 1
